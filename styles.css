@@ -557,6 +557,46 @@ body {
   box-shadow: 0 0 0 5px rgba(155, 103, 41, 0.32), 0 8px 18px rgba(0, 0, 0, 0.45);
 }
 
+/* Archival Brass Cluster Seal */
+.archival-cluster-wrap {
+  background: transparent;
+  border: none;
+}
+
+.archival-cluster {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #b57d38, #6e4619);
+  border: 2.5px solid #fffaf0;
+  box-shadow: 0 0 0 4px rgba(155, 103, 41, 0.25), 0 5px 14px rgba(24, 16, 8, 0.42);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fffdf8;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.sort-chip-btn {
+  padding: 0.32rem 0.65rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-soft);
+  background: var(--bg-card);
+  color: var(--ink-secondary);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.7rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.16s ease;
+}
+
+.sort-chip-btn:hover {
+  border-color: var(--accent-brass);
+  color: var(--ink-primary);
+}
+
 /* Leaflet Popup Styling */
 .leaflet-popup-content-wrapper {
   background: var(--bg-card);

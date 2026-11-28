@@ -7,6 +7,7 @@
     era: "all",
     region: "all",
     search: "",
+    sortAsc: true,
     showFerryRoutes: true,
     activeStoryId: null,
     theme: "parchment"
@@ -35,6 +36,7 @@
   const fitIstanbulBtn = document.getElementById("fit-istanbul-btn");
 
   const activeResultsCount = document.getElementById("active-results-count");
+  const sortOrderBtn = document.getElementById("sort-order-btn");
   const storyCardsList = document.getElementById("story-cards-list");
   const timelineTrack = document.getElementById("timeline-track");
 
@@ -72,7 +74,7 @@
 
   function getFilteredStories() {
     const q = normalizeTurkish(state.search.trim());
-    return DATA.stories.filter((story) => {
+    const filtered = DATA.stories.filter((story) => {
       if (state.era !== "all" && story.eraGroup !== state.era) return false;
       if (state.region !== "all" && story.region !== state.region) return false;
       if (q) {
@@ -83,6 +85,7 @@
       }
       return true;
     });
+    return filtered.sort((a, b) => (state.sortAsc ? a.yearSort - b.yearSort : b.yearSort - a.yearSort));
   }
 
   function updateRegionCounts() {
@@ -124,7 +127,22 @@
     }).addTo(map);
 
     ferryLayer = L.layerGroup().addTo(map);
-    markerLayer = L.layerGroup().addTo(map);
+    if (typeof L.markerClusterGroup === "function") {
+      markerLayer = L.markerClusterGroup({
+        maxClusterRadius: 26,
+        disableClusteringAtZoom: 13,
+        spiderfyOnMaxZoom: true,
+        showCoverageOnHover: false,
+        iconCreateFunction: (cluster) =>
+          L.divIcon({
+            className: "archival-cluster-wrap",
+            html: `<div class="archival-cluster" title="${cluster.getChildCount()} İstanbul durağı — yakınlaştırmak için dokunun">${cluster.getChildCount()}</div>`,
+            iconSize: [38, 38]
+          })
+      }).addTo(map);
+    } else {
+      markerLayer = L.layerGroup().addTo(map);
+    }
 
     renderFerryRoutes();
   }
@@ -312,9 +330,20 @@
     });
 
     if (story && map && fly) {
-      map.flyTo([story.lat, story.lng], 14.5, { duration: 0.9 });
       const marker = markersById.get(story.id);
-      if (marker) marker.openPopup();
+      if (marker && typeof markerLayer.zoomToShowLayer === "function") {
+        markerLayer.zoomToShowLayer(marker, () => {
+          map.flyTo([story.lat, story.lng], Math.max(map.getZoom(), 14.5), { duration: 0.7 });
+          marker.openPopup();
+        });
+      } else {
+        map.flyTo([story.lat, story.lng], 14.5, { duration: 0.9 });
+        if (marker) marker.openPopup();
+      }
+    }
+    const activeCard = storyCardsList.querySelector(`.story-card[data-story-id="${storyId}"]`);
+    if (activeCard && !fly) {
+      activeCard.scrollIntoView({ behavior: "smooth", block: "nearest" });
     }
   }
 
@@ -464,6 +493,14 @@
 
     resetFiltersBtn.addEventListener("click", resetAllFilters);
     fitIstanbulBtn.addEventListener("click", fitAllVisible);
+
+    if (sortOrderBtn) {
+      sortOrderBtn.addEventListener("click", () => {
+        state.sortAsc = !state.sortAsc;
+        sortOrderBtn.textContent = state.sortAsc ? "↕ 1765 → 1977" : "↕ 1977 → 1765";
+        refreshUI(false);
+      });
+    }
 
     randomStoryBtn.addEventListener("click", () => {
       const pool = getFilteredStories().length ? getFilteredStories() : DATA.stories;

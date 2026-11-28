@@ -15,11 +15,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
 
-  <!-- Leaflet 1.9.4 Interactive Map -->
+  <!-- Leaflet 1.9.4 + MarkerCluster for scalable 40–840+ archive pins -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" crossorigin="" />
   <link rel="stylesheet" href="styles.css" />
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" crossorigin="" defer></script>
   <script src="data.js" defer></script>
   <script src="app.js" defer></script>
 </head>
@@ -33,7 +35,7 @@
       <div class="brand-copy">
         <div class="brand-row">
           <h1>Eskiden <em>İstanbul’um</em></h1>
-          <span class="archive-tag">KENT HAFIZASI ATLASI · 1775–1970</span>
+          <span class="archive-tag">KENT HAFIZASI ATLASI · 1765–1977</span>
         </div>
         <p class="brand-subtitle">“İstanbul’un unutulmuş hikâyeleri, kaybolan izleri… Tarihte bir yolculuğa hazır mısınız?”</p>
       </div>
@@ -66,10 +68,10 @@
     <div class="era-ribbon-left">
       <span class="kicker-label">ZAMAN DİLİMİ</span>
       <div class="era-pills" id="era-filters" role="tablist">
-        <button class="era-pill active" data-era="all" type="button">Tüm Dönemler · 1775–1970</button>
+        <button class="era-pill active" data-era="all" type="button">Tüm Dönemler · 1765–1977</button>
         <button class="era-pill" data-era="ottoman" type="button">18. &amp; 19. Yüzyıl · Osmanlı İzleri</button>
         <button class="era-pill" data-era="republic" type="button">1900–1938 · Cumhuriyet’e Doğru</button>
-        <button class="era-pill" data-era="nostalgia" type="button">1940–1970 · Eski Mahalleler &amp; Kıyılar</button>
+        <button class="era-pill" data-era="nostalgia" type="button">1940–1977 · Eski Mahalleler &amp; Kıyılar</button>
       </div>
     </div>
 
@@ -91,32 +93,32 @@
       <button class="reg-tab active" data-region="all" type="button">
         <span class="reg-dot dot-all"></span>
         <span>Tüm İstanbul</span>
-        <span class="tab-count" id="count-all">16</span>
+        <span class="tab-count" id="count-all">40</span>
       </button>
       <button class="reg-tab" data-region="halic" type="button">
         <span class="reg-dot dot-halic"></span>
         <span>Haliç Kıyıları</span>
-        <span class="tab-count" id="count-halic">4</span>
+        <span class="tab-count" id="count-halic">5</span>
       </button>
       <button class="reg-tab" data-region="bogaz" type="button">
         <span class="reg-dot dot-bogaz"></span>
         <span>Boğaziçi &amp; Sarıyer</span>
-        <span class="tab-count" id="count-bogaz">5</span>
+        <span class="tab-count" id="count-bogaz">10</span>
       </button>
       <button class="reg-tab" data-region="yarimada" type="button">
         <span class="reg-dot dot-yarimada"></span>
         <span>Tarihi Yarımada</span>
-        <span class="tab-count" id="count-yarimada">4</span>
+        <span class="tab-count" id="count-yarimada">7</span>
       </button>
       <button class="reg-tab" data-region="pera" type="button">
         <span class="reg-dot dot-pera"></span>
         <span>Pera &amp; Şişli</span>
-        <span class="tab-count" id="count-pera">2</span>
+        <span class="tab-count" id="count-pera">7</span>
       </button>
       <button class="reg-tab" data-region="anadolu" type="button">
         <span class="reg-dot dot-anadolu"></span>
         <span>Anadolu Yakası</span>
-        <span class="tab-count" id="count-anadolu">1</span>
+        <span class="tab-count" id="count-anadolu">11</span>
       </button>
     </div>
 
@@ -161,9 +163,11 @@
       <div class="sidebar-header">
         <div>
           <span class="kicker-label">SEÇİLİ ARŞİV DURAKLARI</span>
-          <h2 class="sidebar-title"><span id="active-results-count">16</span> İstanbul Hatırası</h2>
+          <h2 class="sidebar-title"><span id="active-results-count">40</span> İstanbul Hatırası</h2>
         </div>
-        <span class="sidebar-hint">Haritadaki numaralara veya kartlara dokunun</span>
+        <button id="sort-order-btn" class="sort-chip-btn" type="button" title="Kronolojik sıralama yönünü değiştir">
+          ↕ 1765 → 1977
+        </button>
       </div>
 
       <div id="story-cards-list" class="story-cards-list">
