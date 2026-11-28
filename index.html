@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="parchment">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eskiden İstanbul'um — Unutulmuş Hikâyeler &amp; Kaybolan İzler Atlası</title>
+  <meta name="description" content="İstanbul’un unutulmuş hikâyeleri, kaybolan izleri… @eskiden_istanbulum arşivinden interaktif İstanbul Hafıza Haritası ve Zaman Tüneli (1775–1970)." />
+  <meta property="og:title" content="Eskiden İstanbul'um — Dijital Hafıza Haritası &amp; Zaman Tüneli" />
+  <meta property="og:description" content="İstanbul’un unutulmuş hikâyeleri, kaybolan kıyıları, yalıları ve mahalleleri arasında interaktif bir zaman yolculuğu." />
+  <meta property="og:image" content="assets/posts/sutluce-1890.webp" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/posts/avatar.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+
+  <!-- Leaflet 1.9.4 Interactive Map -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <!-- Archival Top Header -->
+  <header class="topbar">
+    <div class="brand">
+      <a href="https://www.instagram.com/eskiden_istanbulum/" target="_blank" rel="noopener noreferrer" class="avatar-link" title="@eskiden_istanbulum Instagram sayfasına git">
+        <img src="assets/posts/avatar.svg" alt="Eskiden İstanbul'um" class="brand-avatar" />
+      </a>
+      <div class="brand-copy">
+        <div class="brand-row">
+          <h1>Eskiden <em>İstanbul’um</em></h1>
+          <span class="archive-tag">KENT HAFIZASI ATLASI · 1775–1970</span>
+        </div>
+        <p class="brand-subtitle">“İstanbul’un unutulmuş hikâyeleri, kaybolan izleri… Tarihte bir yolculuğa hazır mısınız?”</p>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <div class="view-switcher" role="tablist" aria-label="Görünüm seçici">
+        <button id="view-map-btn" class="view-btn active" type="button" role="tab" aria-selected="true">
+          <span aria-hidden="true">🗺️</span> Hafıza Haritası
+        </button>
+        <button id="view-timeline-btn" class="view-btn" type="button" role="tab" aria-selected="false">
+          <span aria-hidden="true">⏳</span> Zaman Tüneli
+        </button>
+      </div>
+
+      <button id="theme-toggle" class="theme-btn" type="button" aria-label="Karanlık Oda ve Parşömen görünümü arasında geçiş yap" title="Parşömen / Karanlık Oda">
+        <span id="theme-icon">☾</span>
+        <span id="theme-label">Karanlık Oda</span>
+      </button>
+
+      <a href="https://www.instagram.com/eskiden_istanbulum/" target="_blank" rel="noopener noreferrer" class="ig-cta-btn">
+        <span>@eskiden_istanbulum</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Era / Chronology Ribbon -->
+  <section class="era-ribbon" aria-label="Tarihsel dönem seçici">
+    <div class="era-ribbon-left">
+      <span class="kicker-label">ZAMAN DİLİMİ</span>
+      <div class="era-pills" id="era-filters" role="tablist">
+        <button class="era-pill active" data-era="all" type="button">Tüm Dönemler · 1775–1970</button>
+        <button class="era-pill" data-era="ottoman" type="button">18. &amp; 19. Yüzyıl · Osmanlı İzleri</button>
+        <button class="era-pill" data-era="republic" type="button">1900–1938 · Cumhuriyet’e Doğru</button>
+        <button class="era-pill" data-era="nostalgia" type="button">1940–1970 · Eski Mahalleler &amp; Kıyılar</button>
+      </div>
+    </div>
+
+    <div class="era-ribbon-right">
+      <div class="stats-pill" title="Instagram arşiv istatistikleri">
+        <span><strong>842+</strong> Arşiv Öyküsü</span>
+        <span class="dot-sep">·</span>
+        <span><strong>31.2B</strong> Takipçi</span>
+      </div>
+      <button id="random-story-btn" class="surprise-btn" type="button" title="Arşivden rastgele bir İstanbul durağı aç">
+        ✦ Rastgele Bir Hatıra
+      </button>
+    </div>
+  </section>
+
+  <!-- Region & Search Filter Bar -->
+  <section class="filter-bar" aria-label="Semt bölgeleri ve arama">
+    <div class="region-tabs" id="region-filters" role="tablist">
+      <button class="reg-tab active" data-region="all" type="button">
+        <span class="reg-dot dot-all"></span>
+        <span>Tüm İstanbul</span>
+        <span class="tab-count" id="count-all">16</span>
+      </button>
+      <button class="reg-tab" data-region="halic" type="button">
+        <span class="reg-dot dot-halic"></span>
+        <span>Haliç Kıyıları</span>
+        <span class="tab-count" id="count-halic">4</span>
+      </button>
+      <button class="reg-tab" data-region="bogaz" type="button">
+        <span class="reg-dot dot-bogaz"></span>
+        <span>Boğaziçi &amp; Sarıyer</span>
+        <span class="tab-count" id="count-bogaz">5</span>
+      </button>
+      <button class="reg-tab" data-region="yarimada" type="button">
+        <span class="reg-dot dot-yarimada"></span>
+        <span>Tarihi Yarımada</span>
+        <span class="tab-count" id="count-yarimada">4</span>
+      </button>
+      <button class="reg-tab" data-region="pera" type="button">
+        <span class="reg-dot dot-pera"></span>
+        <span>Pera &amp; Şişli</span>
+        <span class="tab-count" id="count-pera">2</span>
+      </button>
+      <button class="reg-tab" data-region="anadolu" type="button">
+        <span class="reg-dot dot-anadolu"></span>
+        <span>Anadolu Yakası</span>
+        <span class="tab-count" id="count-anadolu">1</span>
+      </button>
+    </div>
+
+    <div class="filter-tools">
+      <button id="ferry-toggle-btn" class="toggle-chip active" type="button" title="Tarihi Haliç, Boğaziçi ve Marmara kıyı hatlarını göster/gizle">
+        ⛴ Eski Kıyı &amp; Vapur Hatları
+      </button>
+
+      <div class="search-wrap">
+        <svg class="search-svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+        </svg>
+        <input id="search-input" type="search" placeholder="Semt, yalı, iskele veya yıl ara (Hasköy, Sarıyer, 1890…)" autocomplete="off" />
+        <button id="reset-filters-btn" class="reset-btn hidden" type="button">Sıfırla</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 1: Interactive Memory Map + Curated Sidebar -->
+  <main id="atlas-workspace" class="atlas-workspace">
+    <section class="map-panel" aria-label="Eski İstanbul İnteraktif Hafıza Haritası">
+      <div id="istanbul-map" class="istanbul-map"></div>
+
+      <div class="map-overlay-top">
+        <button id="fit-istanbul-btn" class="map-control-pill" type="button" title="Tüm İstanbul duraklarını haritaya sığdır">
+          🧭 Tüm İstanbul’u Göster
+        </button>
+      </div>
+
+      <div class="map-legend" aria-hidden="true">
+        <span class="legend-title">BÖLGE İŞARETLERİ</span>
+        <span class="legend-item"><i class="reg-dot dot-halic"></i> Haliç</span>
+        <span class="legend-item"><i class="reg-dot dot-bogaz"></i> Boğaziçi</span>
+        <span class="legend-item"><i class="reg-dot dot-yarimada"></i> Tarihi Yarımada</span>
+        <span class="legend-item"><i class="reg-dot dot-pera"></i> Pera &amp; Şişli</span>
+        <span class="legend-item"><i class="reg-dot dot-anadolu"></i> Anadolu</span>
+      </div>
+    </section>
+
+    <aside class="stories-sidebar" aria-label="Seçili İstanbul hikâyeleri">
+      <div class="sidebar-header">
+        <div>
+          <span class="kicker-label">SEÇİLİ ARŞİV DURAKLARI</span>
+          <h2 class="sidebar-title"><span id="active-results-count">16</span> İstanbul Hatırası</h2>
+        </div>
+        <span class="sidebar-hint">Haritadaki numaralara veya kartlara dokunun</span>
+      </div>
+
+      <div id="story-cards-list" class="story-cards-list">
+        <!-- Populated dynamically by app.js -->
+      </div>
+    </aside>
+  </main>
+
+  <!-- VIEW 2: Chronological Zaman Tüneli Exhibition -->
+  <section id="timeline-workspace" class="timeline-workspace hidden" aria-label="Zaman Tüneli Kronolojik Sergisi">
+    <div class="timeline-intro">
+      <span class="kicker-label">KRONOLOJİK DİJİTAL SERGİ · 1775 → 1970</span>
+      <h2>İstanbul’un <em>Zaman Tüneli</em></h2>
+      <p>
+        Tersâne-i Âmire’den Sébah &amp; Joaillier panoramalarına, 1920’lerin Boğaz dalyanlarından sahil yolu öncesi Samatya kumsallarına uzanan seçilmiş arşiv öyküleri.
+      </p>
+    </div>
+
+    <div id="timeline-track" class="timeline-track">
+      <!-- Populated dynamically by app.js -->
+    </div>
+  </section>
+
+  <!-- Footer with Social Channels -->
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <strong>Eskiden İstanbul’um</strong>
+      <span>“Ben yola çıktım, sizi de beklerim…” — İstanbul’un yaşayan dijital hafıza arşivi.</span>
+    </div>
+    <div class="footer-links">
+      <a href="https://www.instagram.com/eskiden_istanbulum/" target="_blank" rel="noopener noreferrer">Instagram (@eskiden_istanbulum) ↗</a>
+      <a href="https://www.threads.com/@eskiden_istanbulum" target="_blank" rel="noopener noreferrer">Threads ↗</a>
+      <a href="https://www.facebook.com/2347625438841586" target="_blank" rel="noopener noreferrer">Facebook Sayfası ↗</a>
+    </div>
+  </footer>
+
+  <!-- Archival Story Reader Modal -->
+  <div id="story-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="story-sheet">
+      <button id="close-story-modal" class="modal-close-btn" type="button" aria-label="Kapat">✕</button>
+
+      <div class="sheet-grid">
+        <div class="sheet-media">
+          <div class="archival-plate">
+            <img id="modal-img" src="" alt="" />
+          </div>
+          <p id="modal-plate-caption" class="plate-caption"></p>
+
+          <div class="sheet-nav-row">
+            <button id="modal-prev-btn" class="sheet-step-btn" type="button">← Önceki Durak</button>
+            <button id="modal-locate-btn" class="sheet-step-btn" type="button">📍 Haritada Odakla</button>
+            <button id="modal-next-btn" class="sheet-step-btn" type="button">Sonraki Durak →</button>
+          </div>
+        </div>
+
+        <div class="sheet-content">
+          <div class="sheet-badges">
+            <span id="modal-era-badge" class="badge badge-era"></span>
+            <span id="modal-region-badge" class="badge badge-region"></span>
+            <span id="modal-media-badge" class="badge badge-media"></span>
+          </div>
+
+          <h2 id="modal-title" class="sheet-title"></h2>
+          <p id="modal-subtitle" class="sheet-subtitle"></p>
+
+          <blockquote id="modal-quote" class="sheet-quote"></blockquote>
+
+          <p id="modal-excerpt" class="sheet-excerpt"></p>
+
+          <div class="then-now-box">
+            <div class="then-col">
+              <span class="tn-label">✦ BİR ZAMANLAR</span>
+              <p id="modal-then"></p>
+            </div>
+            <div class="now-col">
+              <span class="tn-label">◈ BUGÜN</span>
+              <p id="modal-now"></p>
+            </div>
+          </div>
+
+          <div class="sheet-actions">
+            <a id="modal-ig-link" href="#" target="_blank" rel="noopener noreferrer" class="primary-ig-btn">
+              Instagram’da Hikâyenin Tamamını ve Yorumları Oku ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Special Private Birthday Postcard Modal (Only triggered via ?hediye=1 or hediye.html) -->
+  <div id="gift-modal" class="modal-backdrop gift-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="gift-heading">
+    <div class="postcard-card">
+      <button id="close-gift-modal" class="modal-close-btn" type="button" aria-label="Kartpostalı kapat">✕</button>
+
+      <div class="postcard-top">
+        <div class="postmark">
+          <span>İSTANBUL HATIRASI</span>
+          <strong>28 KASIM</strong>
+          <small>ÖZEL BASKI</small>
+        </div>
+        <div class="stamp-box">
+          <img src="assets/posts/avatar.svg" alt="Eskiden İstanbul'um Pulu" />
+        </div>
+      </div>
+
+      <div class="postcard-body">
+        <span class="gift-kicker">DOĞUM GÜNÜN KUTLU OLSUN ✦</span>
+        <h2 id="gift-heading">İyi ki Doğdun!</h2>
+        <p class="gift-lead">
+          İstanbul’un unutulmuş hikâyelerini, kaybolan kıyılarını, eski mahalle sıcaklığını ve zarafetini büyük bir emekle yaşatan <strong>Eskiden İstanbul’um</strong> yolculuğun için sana özel bir armağan…
+        </p>
+        <p class="gift-note">
+          Emekle yazdığın hikâyeler artık hem <strong>İnteraktif İstanbul Hafıza Haritası</strong>’nda hem de <strong>Zaman Tüneli</strong>’nde yaşıyor. İstersen bu sayfanın ana adresini doğrudan Instagram profilindeki bağlantı (bio) kısmına ekleyip tüm takipçilerinle paylaşabilirsin!
+        </p>
+        <p class="gift-signoff">Nice sağlıklı, huzurlu ve bol hikâyeli yaşlara… Sevgilerimle ♥</p>
+
+        <button id="open-gift-btn" class="open-atlas-btn" type="button">
+          Haritayı ve Zaman Tünelini Keşfet →
+        </button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
