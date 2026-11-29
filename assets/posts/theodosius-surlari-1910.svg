@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="1910 İstanbul Kara Surları Arşiv Film Karesi">
+  <defs>
+    <radialGradient id="nitrate" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#3a3228"/>
+      <stop offset="68%" stop-color="#221d17"/>
+      <stop offset="100%" stop-color="#110e0b"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#nitrate)"/>
+  <!-- Silent film ornate intertitle border -->
+  <rect x="28" y="26" width="584" height="428" rx="8" fill="none" stroke="#bda582" stroke-width="2" opacity="0.72"/>
+  <rect x="36" y="34" width="568" height="412" rx="5" fill="none" stroke="#8f7858" stroke-width="1" stroke-dasharray="6 4" opacity="0.55"/>
+  <!-- Stylized Double Theodosian Walls silhouette -->
+  <g fill="#191510" stroke="#c8b28e" stroke-width="1.5" opacity="0.78">
+    <!-- Left Tower -->
+    <path d="M120 265 L120 155 L134 155 L134 168 L148 168 L148 155 L162 155 L162 168 L176 168 L176 155 L190 155 L190 265 Z"/>
+    <!-- Curtain Wall -->
+    <path d="M190 265 L190 198 L208 198 L208 210 L226 210 L226 198 L244 198 L244 210 L262 210 L262 198 L280 198 L280 265 Z"/>
+    <!-- Central Weathered Tower -->
+    <path d="M280 265 L280 142 L296 142 L296 156 L312 156 L312 142 L328 142 L328 158 L342 166 L354 154 L366 162 L366 265 Z"/>
+    <!-- Right Broken Rampart -->
+    <path d="M366 265 L366 204 L388 204 L404 216 L422 202 L442 212 L462 192 L462 164 L478 164 L478 176 L494 176 L494 164 L512 164 L512 265 Z"/>
+    <!-- Arched Gate -->
+    <path d="M222 265 L222 232 A16 16 0 0 1 254 232 L254 265 Z" fill="#0f0c09"/>
+  </g>
+  <line x1="88" y1="265" x2="552" y2="265" stroke="#bda582" stroke-width="1.6" opacity="0.65"/>
+  <!-- 1910 Archival Intertitle Typography -->
+  <text x="320" y="96" text-anchor="middle" fill="#ccb693" font-family="monospace" font-size="13" letter-spacing="3">ARCHIVIO STORICO · 1910</text>
+  <text x="320" y="318" text-anchor="middle" fill="#f3e8d2" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="22">“I resti del muro doppio Teodosiano</text>
+  <text x="320" y="346" text-anchor="middle" fill="#f3e8d2" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="22">costruito nel 441”</text>
+  <text x="320" y="388" text-anchor="middle" fill="#d4b98c" font-family="Georgia, serif" font-size="16" font-weight="700" letter-spacing="1.2">İSTANBUL KARA SURLARI (MS 441) · 1910 FİLM BELGESİ</text>
+  <text x="320" y="418" text-anchor="middle" fill="#9c8667" font-family="monospace" font-size="12" letter-spacing="1.5">@eskiden_istanbulum</text>
+</svg>

@@ -4,7 +4,7 @@
 
 **Canlı Harita & Zaman Tüneli:** [https://eskidenistanbulum.github.io/](https://eskidenistanbulum.github.io/)
 
-Bu dijital arşiv, [@eskiden_istanbulum](https://www.instagram.com/eskiden_istanbulum/) sayfasında paylaşılan tarihi İstanbul araştırmalarını, kaybolan yalıları, iskeleleri, konakları ve mahalle hikâyelerini interaktif bir **Hafıza Haritası** ve **Zaman Tüneli (1775–1970)** üzerinde bir araya getirir.
+Bu dijital arşiv, [@eskiden_istanbulum](https://www.instagram.com/eskiden_istanbulum/) sayfasında paylaşılan tarihi İstanbul araştırmalarını, kaybolan yalıları, iskeleleri, konakları ve mahalle hikâyelerini interaktif bir **Hafıza Haritası** ve **Zaman Tüneli (1722–1980, 100 seçilmiş durak)** üzerinde bir araya getirir.
 
 ## Bağlantılar
 - **Instagram:** [@eskiden_istanbulum](https://www.instagram.com/eskiden_istanbulum/)
