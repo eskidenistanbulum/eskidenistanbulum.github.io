@@ -497,7 +497,7 @@
     if (sortOrderBtn) {
       sortOrderBtn.addEventListener("click", () => {
         state.sortAsc = !state.sortAsc;
-        sortOrderBtn.textContent = state.sortAsc ? "↕ 1765 → 1977" : "↕ 1977 → 1765";
+        sortOrderBtn.textContent = state.sortAsc ? "↕ 1722 → 1980" : "↕ 1980 → 1722";
         refreshUI(false);
       });
     }
