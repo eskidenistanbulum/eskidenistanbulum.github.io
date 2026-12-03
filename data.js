@@ -1,4 +1,4 @@
-// Real archival stories curated directly from @eskiden_istanbulum (100 stories)
+// Real archival stories curated directly from @eskiden_istanbulum (130 stories)
 window.ESKIDEN_DATA = {
   "profile": {
     "name": "Eskiden İstanbul'um",
@@ -195,6 +195,32 @@ window.ESKIDEN_DATA = {
   ],
   "stories": [
     {
+      "id": "amcazade-huseyin-pasa-1699",
+      "title": "Boğaz’ın En Eski Yalısı: Amcazâde Hüseyin Paşa Yalısı",
+      "subtitle": "1699 Karlofça Antlaşması’ndan günümüze ulaşan en eski Boğaziçi sivil mimari mirası",
+      "semt": "Anadoluhisarı – Kanlıca Körfezi, Beykoz",
+      "region": "anadolu",
+      "regionLabel": "Anadolu & Adalar",
+      "eraGroup": "ottoman",
+      "eraLabel": "17.–19. Yüzyıl · Osmanlı İzleri",
+      "yearSort": 1699,
+      "yearDisplay": "1699",
+      "mediaType": "Fotoğraf Arşivi",
+      "lat": 41.0882,
+      "lng": 29.0663,
+      "image": "assets/posts/amcazade-yalisi-1699.webp",
+      "plateCaption": "Amcazâde Hüseyin Paşa Yalısı Divanhanesi (1699) / Anadoluhisarı, Beykoz",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/p/DPauncSjKSw/",
+      "quote": "Yalının en önemli özelliği, İstanbul Boğazı’nda günümüze ulaşan yalılar içinde en eskisi olmasıdır.",
+      "excerpt": "Köprülü ailesinden Sadrazam Amcazâde Hüseyin Paşa tarafından 1699 yılında yaptırılan ve Kırmızı Yalı / Direkli Yalı adlarıyla da anılan bu benzersiz divanhane, T-planlı fıskiyeli salonu ve altın varaklı kalemişi çiçek bezemeleriyle üç asrı aşkın süredir Boğaz sularına eğilir.",
+      "thenNow": {
+        "then": "1699 Karlofça müzakerelerinin ardından divanhanesinde elçilerin ağırlandığı aşı boyalı Köprülü sahilsarayı.",
+        "now": "Boğaziçi’ndeki en eski ahşap yalı kalıntısı olarak Anadoluhisarı kıyısında restorasyon ve koruma bekleyen eşsiz miras."
+      },
+      "pinned": false,
+      "number": 1
+    },
+    {
       "id": "caglayan-kasri-1722",
       "title": "Kâğıthane’de Üç Kez Doğup Yok Olan Bir Saray: Çağlayan Kasrı",
       "subtitle": "Lale Devri’nde (1722–1730) Sadâbâd kıyılarında yükselen 173 kasrın kalbi",
@@ -218,7 +244,7 @@ window.ESKIDEN_DATA = {
         "now": "Modern kent dokusu içinde Kâğıthane Hasbahçe çevresinde korunan tarihi nişangâh ve kapı izleri."
       },
       "pinned": false,
-      "number": 1
+      "number": 2
     },
     {
       "id": "tokat-kasri-1746",
@@ -244,7 +270,7 @@ window.ESKIDEN_DATA = {
         "now": "Adını bugünkü Tokatköy semtine bırakan, kendisi ise tarihe karışmış kayıp Osmanlı kasrı."
       },
       "pinned": false,
-      "number": 2
+      "number": 3
     },
     {
       "id": "zarif-mustafa-pasa-1755",
@@ -270,7 +296,33 @@ window.ESKIDEN_DATA = {
         "now": "Anadoluhisarı Körfez Caddesi’nde özgün cumbalı dokusuyla yaşayan en kıymetli Boğaz yalılarından biri."
       },
       "pinned": false,
-      "number": 3
+      "number": 4
+    },
+    {
+      "id": "saffet-pasa-yalisi-1760",
+      "title": "Kanlıca’da Dört Padişah Görmüş Bir Miras: Saffet Paşa Yalısı",
+      "subtitle": "1760’ta Ethem Efendi’nin kurduğu, Hariciye Nazırı ve Sadrazam Saffet Paşa’yla ünlenen yalı",
+      "semt": "Kanlıca Sahili, Beykoz",
+      "region": "anadolu",
+      "regionLabel": "Anadolu & Adalar",
+      "eraGroup": "ottoman",
+      "eraLabel": "17.–19. Yüzyıl · Osmanlı İzleri",
+      "yearSort": 1760,
+      "yearDisplay": "1760",
+      "mediaType": "Fotoğraf Arşivi",
+      "lat": 41.0968,
+      "lng": 29.0651,
+      "image": "assets/posts/saffet-pasa-yalisi-1760.webp",
+      "plateCaption": "Saffet Paşa Yalısı / Barış Manço Caddesi, Kanlıca",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/p/DOQJJz6DDT6/",
+      "quote": "1760 yılında Ethem Efendi tarafından yaptırılan yalı, adını dört padişahla çalışan Sadrazam Saffet Paşa’dan aldı.",
+      "excerpt": "Kanlıca Barış Manço Caddesi üzerinde yükselen 1760 tarihli yalı, Tanzimat devrinin önemli diplomatı ve sadrazamı Mehmed Esad Saffet Paşa ile anıldı; 1976 yangını sonrasında aslına uygun biçimde yeniden inşa edilerek Kanlıca silüetindeki yerini korudu.",
+      "thenNow": {
+        "then": "Harem, selamlık ve kayıkhanesiyle 18. yüzyıl Kanlıca Koyu’nun en zarif sahilhanelerinden biri.",
+        "now": "1976 yangını sonrası yeniden ayağa kaldırılan Kanlıca’nın tarihi kıyı mücevheri."
+      },
+      "pinned": false,
+      "number": 5
     },
     {
       "id": "muhsinzade-yalisi-1765",
@@ -296,11 +348,11 @@ window.ESKIDEN_DATA = {
         "now": "Tarihi cephe dokusuna sadık kalınarak yeniden inşa edilen Kuruçeşme rıhtımındaki simge yapı."
       },
       "pinned": false,
-      "number": 4
+      "number": 6
     },
     {
       "id": "muhendishane-1775",
-      "number": 5,
+      "number": 7,
       "title": "Haliç’in Kıyısında Bir Okul: Mühendishâne-i Bahrî-i Hümâyun",
       "subtitle": "Tersâne-i Âmire’de Hendesehâne’den Cumhuriyet’in mühendislik mirasına",
       "semt": "Kasımpaşa – Hasköy Sahili",
@@ -323,6 +375,32 @@ window.ESKIDEN_DATA = {
         "now": "İTÜ ve Deniz Harp Okulu’na uzanan 250 yıllık teknik eğitim geleneğinin Haliç kıyısındaki doğuş noktası."
       },
       "pinned": false
+    },
+    {
+      "id": "bostancibasi-abdullah-aga-1780",
+      "title": "Çengelköy’ün Sessiz Tanığı: Bostancıbaşı Abdullah Ağa Yalısı",
+      "subtitle": "Boğaz’ın güvenliğinden sorumlu Bostancıbaşı’ndan kalan geleneksel ahşap zarafet",
+      "semt": "Çengelköy Sahili, Üsküdar",
+      "region": "anadolu",
+      "regionLabel": "Anadolu & Adalar",
+      "eraGroup": "ottoman",
+      "eraLabel": "17.–19. Yüzyıl · Osmanlı İzleri",
+      "yearSort": 1780,
+      "yearDisplay": "18. Yüzyıl Sonu",
+      "mediaType": "Fotoğraf Arşivi",
+      "lat": 41.0506,
+      "lng": 29.0522,
+      "image": "assets/posts/bostancibasi-abdullah-aga.webp",
+      "plateCaption": "Bostancıbaşı Abdullah Ağa Yalısı / Çengelköy İskelesi Güneyi",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/p/DP8Kr3ViPLb/",
+      "quote": "Bu yalılar sadece birer konut değil; Boğaz’ın belleğini yüzyıllar boyu taşıyan sessiz tanıklardır.",
+      "excerpt": "III. Selim ve II. Mahmud dönemlerinde Boğaz kıyılarını denetleyen Bostancıbaşı Abdullah Ağa ile anılan Çengelköy’deki tarihi ahşap yalı, geniş saçakları ve denize uzanan cumbalarıyla geleneksel Osmanlı sahilhane estetiğini yaşatır.",
+      "thenNow": {
+        "then": "Bostancıbaşı kayıklarının yanaştığı rıhtımıyla 18. yüzyıl Çengelköy sahilhanesi.",
+        "now": "Özenli restorasyonlarla kültür ve sanat etkinliklerine de kapı açan yaşayan Çengelköy mirası."
+      },
+      "pinned": false,
+      "number": 8
     },
     {
       "id": "sadullah-pasa-yalisi-1783",
@@ -348,7 +426,7 @@ window.ESKIDEN_DATA = {
         "now": "Boğaziçi’nde 18. yüzyıl geleneksel plan şemasını koruyarak ayakta kalan en önemli aşı boyalı yalılardan biri."
       },
       "pinned": false,
-      "number": 6
+      "number": 9
     },
     {
       "id": "serifler-yalisi-1785",
@@ -374,7 +452,7 @@ window.ESKIDEN_DATA = {
         "now": "Selamlık bölümü özenle korunarak Tarihi Kentler Birliği’ne ev sahipliği yapan yaşayan müze-yalı."
       },
       "pinned": false,
-      "number": 7
+      "number": 10
     },
     {
       "id": "curuksulu-yalisi-1790",
@@ -400,7 +478,33 @@ window.ESKIDEN_DATA = {
         "now": "Önünden geçen sahil düzenlemesine rağmen Salacak sırtlarında zarafetini koruyan Üsküdar mirası."
       },
       "pinned": false,
-      "number": 8
+      "number": 11
+    },
+    {
+      "id": "ipsilanti-yalisi-1798",
+      "title": "Tarabya’da Fenerli Rum Mirası: İpsilanti Yalısı (Çifte Yalı)",
+      "subtitle": "III. Selim devrinden Fransız Sefareti’ne ve Marmara Üniversitesi yıllarına",
+      "semt": "Tarabya Koyu, Sarıyer",
+      "region": "bogaz",
+      "regionLabel": "Boğaziçi & Sarıyer",
+      "eraGroup": "ottoman",
+      "eraLabel": "17.–19. Yüzyıl · Osmanlı İzleri",
+      "yearSort": 1798,
+      "yearDisplay": "1789 – 1807",
+      "mediaType": "Fotoğraf Arşivi",
+      "lat": 41.1396,
+      "lng": 29.0562,
+      "image": "assets/posts/ipsilanti-yalisi.webp",
+      "plateCaption": "İpsilanti Yalısı (Fransız Yazlık Sefarethanesi) / Tarabya, Sarıyer",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/p/DNum7HfWJRS/",
+      "quote": "Üç büyük yangın atlatan bu ünlü yapıya Boğaz halkı arasında ‘Çifte Yalı’ da denilmektedir.",
+      "excerpt": "III. Selim devrinde Fenerli Rum Beyi Konstantin İpsilanti tarafından Tarabya’da yaptırılan, daha sonra Sultan tarafından Fransız Büyükelçiliği’ne yazlık sefarethane olarak tahsis edilen yalı; 1989–2012 arasında Marmara Üniversitesi kampüsü olarak genç kuşakları ağırladı.",
+      "thenNow": {
+        "then": "Tarabya Koyu’nun kuzey ucunda yükselen Fenerli bey ve Fransız yazlık sefarethanesi.",
+        "now": "Tarabya sahilinde kapsamlı restorasyon bekleyen asırlık ahşap miras."
+      },
+      "pinned": false,
+      "number": 12
     },
     {
       "id": "cevri-kalfa-1808",
@@ -426,7 +530,7 @@ window.ESKIDEN_DATA = {
         "now": "Üsküdar’daki mescidi ve Sultanahmet Divanyolu’ndaki tarihi Cevri Kalfa Sıbyan Mektebi ile yaşayan adı."
       },
       "pinned": false,
-      "number": 9
+      "number": 13
     },
     {
       "id": "hasip-pasa-yalisi-1815",
@@ -452,7 +556,7 @@ window.ESKIDEN_DATA = {
         "now": "Yangınlar ve yeniden yapımlar sonrası Beylerbeyi sahil şeridinde izi sürülen tarihi yalı mirası."
       },
       "pinned": false,
-      "number": 10
+      "number": 14
     },
     {
       "id": "kalender-kasri-1825",
@@ -478,11 +582,63 @@ window.ESKIDEN_DATA = {
         "now": "Kalender Orduevi sınırları içinde korunan sakin Boğaziçi koyu."
       },
       "pinned": false,
-      "number": 11
+      "number": 15
+    },
+    {
+      "id": "murur-tezkeresi-1826",
+      "title": "Osmanlı’da İstanbul’a Giriş Pasaportu: Mürur Tezkeresi",
+      "subtitle": "1800’lerde sur kapılarında ve iskelelerde uygulanan iç pasaport ve vize düzeni",
+      "semt": "Edirnekapı & Topkapı Sur Kapıları",
+      "region": "yarimada",
+      "regionLabel": "Tarihi Yarımada & Marmara",
+      "eraGroup": "ottoman",
+      "eraLabel": "17.–19. Yüzyıl · Osmanlı İzleri",
+      "yearSort": 1826,
+      "yearDisplay": "17.–19. Yüzyıl (1826 Düzenlemesi)",
+      "mediaType": "Belge & Sosyal Tarih Arşivi",
+      "lat": 41.0315,
+      "lng": 28.9362,
+      "image": "assets/posts/murur-tezkeresi.webp",
+      "plateCaption": "Osmanlı Dönemi Mürur Tezkeresi (İç Seyahat Belgesi) ve Sur Kapısı Denetimi",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/p/DLbwUAUt7N6/",
+      "quote": "1800’lü yıllarda taşradan gelen biri şehre öylece giremez; kim olduğunu ve nerede kalacağını bildirmek zorundaydı.",
+      "excerpt": "Başkentin nüfusunu, erzak dengesini ve asayişini korumak amacıyla Osmanlı’da şehre karadan Edirnekapı, Topkapı ve Silivrikapı’dan, denizden ise Galata ve Eminönü iskelelerinden giren yolcular ‘Mürur Tezkeresi’ adlı iç pasaport ibraz etmek zorundaydı.",
+      "thenNow": {
+        "then": "Sur kapılarında zabıta ve ihtisap memurlarının tek tek mühür kontrolü yaptığı 19. yüzyıl Dersaadet’i.",
+        "now": "On altı milyonu aşan metropolün arşiv belgelerinde şaşkınlıkla okunan eski göç denetimi."
+      },
+      "pinned": false,
+      "number": 16
+    },
+    {
+      "id": "kirmizi-yali-halet-cambel-1828",
+      "title": "Arnavutköy’ün Kırmızı Yalısı ve Prof. Dr. Halet Çambel",
+      "subtitle": "1820’lerin aşı boyalı sahilhanesinden olimpiyat sporcusu ve arkeolog Halet Çambel’e",
+      "semt": "Arnavutköy Sahili, Beşiktaş",
+      "region": "bogaz",
+      "regionLabel": "Boğaziçi & Sarıyer",
+      "eraGroup": "ottoman",
+      "eraLabel": "17.–19. Yüzyıl · Osmanlı İzleri",
+      "yearSort": 1828,
+      "yearDisplay": "1820’ler / 1930–2014",
+      "mediaType": "Fotoğraf Arşivi",
+      "lat": 41.0702,
+      "lng": 29.0442,
+      "image": "assets/posts/kirmizi-yali-halet-cambel.webp",
+      "plateCaption": "Halet Çambel & Nail Çakırhan Yalısı (Kırmızı Yalı) / Arnavutköy",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/p/DFj7T0MtXdO/",
+      "quote": "Yalıda uzun yıllar yaşamış Prof. Dr. Halet Çambel ve eşi Nail Çakırhan’dan dolayı bugün onların adıyla anılıyor.",
+      "excerpt": "1820–1830 arasında inşa edilen aşı boyalı Kırmızı Yalı, 1930’da Hasan Cemil Çambel tarafından satın alındı. Türkiye’yi olimpiyatlarda temsil eden ilk kadın sporcularımızdan ve Karatepe-Aslantaş kazılarının efsanevi arkeoloğu Prof. Dr. Halet Çambel ile Ağa Han ödüllü mimar eşi Nail Çakırhan ömür boyu bu çatı altında üretti.",
+      "thenNow": {
+        "then": "19. yüzyıl Arnavutköy’ünün bahçeli, aşı boyalı geleneksel sahilhanesi.",
+        "now": "Halet Çambel’in vasiyetiyle Boğaziçi Üniversitesi’ne bağışlanan bilim ve kültür araştırma mirası."
+      },
+      "pinned": false,
+      "number": 17
     },
     {
       "id": "narmanli-han-1831",
-      "number": 12,
+      "number": 18,
       "title": "Pera’da Bir Zaman Avcısı: Narmanlı Han’ın Hikâyesi",
       "subtitle": "Elçilik binasından Beyaz Ruslara, Tanpınar’dan kedili avlulara",
       "semt": "İstiklal Caddesi, Beyoğlu",
@@ -530,7 +686,7 @@ window.ESKIDEN_DATA = {
         "now": "Bebek sahil yolu istimlakinde tamamen yıkılarak yalnız Boğaziçi albümlerinde yaşayan kayıp miras."
       },
       "pinned": false,
-      "number": 13
+      "number": 19
     },
     {
       "id": "fossati-biraderler-1841",
@@ -556,7 +712,7 @@ window.ESKIDEN_DATA = {
         "now": "İstanbul Üniversitesi Beyazıt Kampüsü ve İstiklal Caddesi’nde hâlâ ayakta duran anıtsal Fossati mirası."
       },
       "pinned": false,
-      "number": 14
+      "number": 20
     },
     {
       "id": "moda-mikhitarist-1842",
@@ -582,7 +738,59 @@ window.ESKIDEN_DATA = {
         "now": "Moda Mektebi Sokak’ta zamana direnen yalnız taş giriş kapısı."
       },
       "pinned": false,
-      "number": 15
+      "number": 21
+    },
+    {
+      "id": "altunizade-zuhtu-pasa-1845",
+      "title": "Bir Semte Adını Veren Mimar Paşa: Altunizâde İsmail Zühtü Paşa",
+      "subtitle": "Dolmabahçe ve Galatasaray’ın bina emini Paşa’nın Nazım Hikmet dizelerine giren konağı",
+      "semt": "Altunizade, Üsküdar",
+      "region": "anadolu",
+      "regionLabel": "Anadolu & Adalar",
+      "eraGroup": "ottoman",
+      "eraLabel": "17.–19. Yüzyıl · Osmanlı İzleri",
+      "yearSort": 1845,
+      "yearDisplay": "1831 – 1860’lar",
+      "mediaType": "Mimari & Semt Belleği",
+      "lat": 41.0218,
+      "lng": 29.0462,
+      "image": "assets/posts/altunizade-zuhtu-pasa.webp",
+      "plateCaption": "Altunizâde İsmail Zühtü Paşa Camii ve Konağı Çevresi / Üsküdar",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/p/DKWQTllIa32/",
+      "quote": "Bir semte adını verecek olan ‘Altunizâde’ lakabını bizzat Padişah II. Mahmud’dan aldı.",
+      "excerpt": "Altunvarakçılar kâhyasının oğlu olarak Enderun’dan yetişen İsmail Zühtü Paşa, Dolmabahçe Sarayı ve Mekteb-i Sultani inşaatlarına nezaret etti; Üsküdar sırtlarında kurduğu cami, mektep, hamam ve beş yüz metrekarelik zarif ahşap konakla tüm semte ‘Altunizade’ adını bıraktı.",
+      "thenNow": {
+        "then": "Yesari Asım Arsoy’dan Abidin Dino’ya sanatçıları ağırlayan bağlar içindeki Altunizade Konağı.",
+        "now": "1866 tarihli Altunizade Camii ve restore edilen kültür merkeziyle yaşayan Üsküdar semti."
+      },
+      "pinned": false,
+      "number": 22
+    },
+    {
+      "id": "vecihi-pasa-yalisi-1850",
+      "title": "Kanlıca Koyu’nun En Büyük Yalısı: Vecîhî Paşa (Prenses Rukiye) Yalısı",
+      "subtitle": "Mihrabat Korusu eteklerinde 1850’de yükselen neoklasik ahşap sahilsaray",
+      "semt": "Kanlıca Koyu, Beykoz",
+      "region": "anadolu",
+      "regionLabel": "Anadolu & Adalar",
+      "eraGroup": "ottoman",
+      "eraLabel": "17.–19. Yüzyıl · Osmanlı İzleri",
+      "yearSort": 1850,
+      "yearDisplay": "1850",
+      "mediaType": "Fotoğraf Arşivi",
+      "lat": 41.0942,
+      "lng": 29.0658,
+      "image": "assets/posts/vecihi-pasa-yalisi-1850.webp",
+      "plateCaption": "Vecîhî Paşa / Prenses Rukiye Yalısı / Kanlıca Koyu, Beykoz",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/p/DGrzmRaIOOC/",
+      "quote": "Arkasını yemyeşil Mihrabat Korusu’na yaslayan Prenses Rukiye Yalısı, Kanlıca Koyu’nun en büyük yalısıdır.",
+      "excerpt": "1850’de Osmanlı devlet adamı Mehmed Vecîhî Paşa tarafından bağdadi teknikle neoklasik üslupta inşa ettirilen geniş cepheli yalı, daha sonra Mısır hanedanından Prenses Rukiye ve Özdemir Atman aileleriyle anılarak Kanlıca Koyu’nun tacına dönüştü.",
+      "thenNow": {
+        "then": "Üçgen alınlığı ve geniş rıhtımıyla Kanlıca Koyu’nu boydan boya kucaklayan 1850 sahilsarayı.",
+        "now": "Mihrabat Korusu altında görkemini koruyarak Boğaz’ı selamlayan tarihi yalı."
+      },
+      "pinned": false,
+      "number": 23
     },
     {
       "id": "ahirkapi-feneri-1857",
@@ -608,7 +816,7 @@ window.ESKIDEN_DATA = {
         "now": "1958 sahil yolu sonrası kara tarafında kalsa da Kıyı Emniyeti korumasında ışığını çakmayı sürdüren tarihi fener."
       },
       "pinned": false,
-      "number": 16
+      "number": 24
     },
     {
       "id": "dolmabahce-tiyatrosu-1857",
@@ -634,7 +842,7 @@ window.ESKIDEN_DATA = {
         "now": "Stadyum ve bulvar düzenlemeleriyle değişen, Saltanat Kapısı ve Saat Kulesi’yle yaşayan Dolmabahçe Meydanı."
       },
       "pinned": false,
-      "number": 17
+      "number": 25
     },
     {
       "id": "ebubekir-ratip-yalisi-1860",
@@ -660,7 +868,7 @@ window.ESKIDEN_DATA = {
         "now": "Yeniköy’ün yalılar dizisinde geçmişin aile öykülerini fısıldamayı sürdüren tarihi yapı."
       },
       "pinned": false,
-      "number": 18
+      "number": 26
     },
     {
       "id": "baltalimani-sahilsarayi-1862",
@@ -686,7 +894,33 @@ window.ESKIDEN_DATA = {
         "now": "1944’ten bu yana Baltalimanı Metin Sabancı Kemik Hastalıkları Eğitim ve Araştırma Hastanesi olarak halka şifa veren saray."
       },
       "pinned": false,
-      "number": 19
+      "number": 27
+    },
+    {
+      "id": "serasker-riza-pasa-1864",
+      "title": "Kandilli’de Zarif Bir Aldatmaca: Serasker Rıza Paşa Yalısı",
+      "subtitle": "Denizden tek katlı görünüp koruya doğru iki kat yükselen Kandilli sahilhanesi",
+      "semt": "Kandilli – Vaniköy, Üsküdar",
+      "region": "anadolu",
+      "regionLabel": "Anadolu & Adalar",
+      "eraGroup": "ottoman",
+      "eraLabel": "17.–19. Yüzyıl · Osmanlı İzleri",
+      "yearSort": 1864,
+      "yearDisplay": "1860’lar",
+      "mediaType": "Fotoğraf Arşivi",
+      "lat": 41.0715,
+      "lng": 29.0584,
+      "image": "assets/posts/serasker-riza-pasa.webp",
+      "plateCaption": "Serasker Rıza Paşa (Mustafa Nuri Paşa) Yalısı / Kandilli, Üsküdar",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/p/DPGUJPpDGD9/",
+      "quote": "Deniz tarafından baktığınızda mütevazı ve tek katlı görünür; oysa aslında iki katlı zarif bir yalıdır.",
+      "excerpt": "Sultan Abdülaziz dönemi devlet adamlarından Mustafa Nuri Paşa ve ardından Serasker Rıza Paşa ile anılan Kandilli–Vaniköy arasındaki yalı, Boğaz’ın akıntılı sularına saygıyla eğilen alçakgönüllü kıyı cephesiyle dikkat çeker.",
+      "thenNow": {
+        "then": "Kayıkhanesi ve işlemeli saçaklarıyla Kandilli akıntısına komşu paşa yalısı.",
+        "now": "Özgün mimari oranlarını koruyarak Vaniköy Caddesi kıyısında yaşayan tarihi sahilhane."
+      },
+      "pinned": false,
+      "number": 28
     },
     {
       "id": "sait-halim-pasa-1865",
@@ -712,7 +946,33 @@ window.ESKIDEN_DATA = {
         "now": "1995 yangını sonrası titizlikle restore edilerek kültür ve davet mekânı olarak yaşayan Boğaz incisi."
       },
       "pinned": false,
-      "number": 20
+      "number": 29
+    },
+    {
+      "id": "damatyan-kalkavan-yalisi-1868",
+      "title": "Fransız Esintili Bir Boğaz Evi: Damatyan (Ziya Kalkavan) Yalısı",
+      "subtitle": "Sultan Abdülaziz dönemi matbaacısı Stephan Damatyan’dan Ziya Kalkavan’a",
+      "semt": "Yeniköy İskele Yanı, Sarıyer",
+      "region": "bogaz",
+      "regionLabel": "Boğaziçi & Sarıyer",
+      "eraGroup": "ottoman",
+      "eraLabel": "17.–19. Yüzyıl · Osmanlı İzleri",
+      "yearSort": 1868,
+      "yearDisplay": "1860’lar – 1956",
+      "mediaType": "Fotoğraf Arşivi",
+      "lat": 41.1214,
+      "lng": 29.0709,
+      "image": "assets/posts/damatyan-kalkavan-yalisi.webp",
+      "plateCaption": "Stephan Damatyan / Ziya Kalkavan Yalısı / Köybaşı Caddesi, Yeniköy",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/p/DFze7W2uWHF/",
+      "quote": "Ünlü matbaacı Stephan Damatyan’ın Boğaz’a kazandırdığı bu özel yapı Fransız mimarisinden esinlenerek tasarlandı.",
+      "excerpt": "Yeniköy Kayıkhanesi’nin hemen yanı başında yükselen zarif mansart çatılı yalı, 19. yüzyıl matbaacılarından Stephan Damatyan tarafından yaptırıldı; 1956’dan itibaren armatör Ziya Kalkavan ailesiyle anılarak Yeniköy’ün en karakteristik simgelerinden biri oldu.",
+      "thenNow": {
+        "then": "Mansart çatısı ve dantel gibi ahşap işçiliğiyle Yeniköy rıhtımının Fransız üsluplu incisi.",
+        "now": "Köybaşı Caddesi üzerinde özgün silüetini koruyan tescilli Yeniköy yalısı."
+      },
+      "pinned": false,
+      "number": 30
     },
     {
       "id": "atli-tramvay-dingo-1869",
@@ -738,7 +998,7 @@ window.ESKIDEN_DATA = {
         "now": "Taksim–Tünel hattındaki nostaljik kırmızı elektrikli tramvay ve dilimizde yaşayan 'Dingo’nun ahırı' deyimi."
       },
       "pinned": false,
-      "number": 21
+      "number": 31
     },
     {
       "id": "kanlica-sefik-bey-1871",
@@ -764,7 +1024,33 @@ window.ESKIDEN_DATA = {
         "now": "Anadolu Boğazı’nın en fotojenik tarihi ahşap sahilhanelerinden biri olarak ayakta duran Kanlıca mirası."
       },
       "pinned": false,
-      "number": 22
+      "number": 32
+    },
+    {
+      "id": "mahmut-nedim-pasa-yalisi-1872",
+      "title": "Vaniköy Kıyısında Tarih: Mahmut Nedim Paşa Yalısı",
+      "subtitle": "Vani Mehmet Efendi’nin semtinde Sadrazam Mahmut Nedim Paşa’dan kalan sahilhane",
+      "semt": "Vaniköy, Üsküdar",
+      "region": "anadolu",
+      "regionLabel": "Anadolu & Adalar",
+      "eraGroup": "ottoman",
+      "eraLabel": "17.–19. Yüzyıl · Osmanlı İzleri",
+      "yearSort": 1872,
+      "yearDisplay": "17. – 19. Yüzyıl",
+      "mediaType": "Fotoğraf Arşivi",
+      "lat": 41.0642,
+      "lng": 29.0566,
+      "image": "assets/posts/mahmut-nedim-pasa.webp",
+      "plateCaption": "Mahmut Nedim Paşa Yalısı ve Vaniköy Sahili, Üsküdar",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/p/DOkpECLDDKW/",
+      "quote": "Adını 17. yüzyıl âlimi Vani Mehmet Efendi’den alan semtin en köklü kıyı yapılarından biri.",
+      "excerpt": "Çengelköy ile Kandilli arasında koruların suya indiği Vaniköy’de yükselen Mahmut Nedim Paşa Yalısı, hem semtin Bizans’tan Osmanlı’ya uzanan katmanlı geçmişini hem de 19. yüzyıl devlet ricalinin Boğaziçi yaşamını yansıtır.",
+      "thenNow": {
+        "then": "Erguvan koruları önünde uzanan geniş bahçeli sadrazam sahilsarayı.",
+        "now": "Vaniköy sahil şeridinde tarihi dokusunu sürdüren seçkin Boğaz yapılarından biri."
+      },
+      "pinned": false,
+      "number": 33
     },
     {
       "id": "musir-fuat-pasa-1873",
@@ -790,7 +1076,7 @@ window.ESKIDEN_DATA = {
         "now": "Karadeniz Ekonomik İşbirliği Örgütü binası olarak İstinye Tokmak Burnu’nda korunan tarihi yapı."
       },
       "pinned": false,
-      "number": 23
+      "number": 34
     },
     {
       "id": "huseyin-avni-pasa-1874",
@@ -816,7 +1102,7 @@ window.ESKIDEN_DATA = {
         "now": "Yalısı tamamen tarihe karışmış, korusu ise Üsküdar–Kuzguncuk sırtlarında yeşil miras olarak kalmış kıyı."
       },
       "pinned": false,
-      "number": 24
+      "number": 35
     },
     {
       "id": "besiktas-akaretler-1875",
@@ -842,7 +1128,7 @@ window.ESKIDEN_DATA = {
         "now": "Atatürk Müzesi, sanat galerileri ve kafeleriyle yaşayan Beşiktaş Akaretler yokuşu."
       },
       "pinned": false,
-      "number": 25
+      "number": 36
     },
     {
       "id": "yenikoy-mardiros-1875",
@@ -868,7 +1154,7 @@ window.ESKIDEN_DATA = {
         "now": "Köybaşı Caddesi üzerinde yalnızca anılarda ve siyah-beyaz karelerde kalan kayıp Yeniköy yapısı."
       },
       "pinned": false,
-      "number": 26
+      "number": 37
     },
     {
       "id": "yesilkoy-ayastefanos-1878",
@@ -894,7 +1180,7 @@ window.ESKIDEN_DATA = {
         "now": "Tarihi istasyonu, kiliseleri ve korunan köşkleriyle İstanbul’un batı kıyısındaki en zarif semtlerden Yeşilköy."
       },
       "pinned": false,
-      "number": 27
+      "number": 38
     },
     {
       "id": "nazime-sultan-yalisi-1882",
@@ -920,11 +1206,11 @@ window.ESKIDEN_DATA = {
         "now": "Suada karşısındaki Kuruçeşme park ve sahil şeridinde yalnızca arşiv fotoğraflarıyla hatırlanan kayıp saray."
       },
       "pinned": false,
-      "number": 28
+      "number": 39
     },
     {
       "id": "cibali-tutun-1884",
-      "number": 29,
+      "number": 40,
       "title": "Haliç’in Kıyısında Kalan Bir Hayat: Cibali Tütün Fabrikası",
       "subtitle": "1884 Reji İdaresi’nden İstanbul’un emek ve sanayi hafızasına",
       "semt": "Cibali – Fener, Haliç",
@@ -947,6 +1233,32 @@ window.ESKIDEN_DATA = {
         "now": "Özenli bir restorasyonla Kadir Has Üniversitesi ve Rezan Has Müzesi olarak yaşayan kültürel miras yapısı."
       },
       "pinned": false
+    },
+    {
+      "id": "ahmet-hayri-bey-yalisi-1885",
+      "title": "İtalya’dan Dönen Genç Mimarın İlk İmzası: Hacı Ahmet Hayri Bey Yalısı",
+      "subtitle": "Rum Kosti Kalfa’nın oğlu Mimar George’un Kanlıca’daki zarif İtalyan üsluplu eseri",
+      "semt": "Kanlıca, Beykoz",
+      "region": "anadolu",
+      "regionLabel": "Anadolu & Adalar",
+      "eraGroup": "ottoman",
+      "eraLabel": "17.–19. Yüzyıl · Osmanlı İzleri",
+      "yearSort": 1885,
+      "yearDisplay": "1880’ler",
+      "mediaType": "Fotoğraf Arşivi",
+      "lat": 41.0998,
+      "lng": 29.0649,
+      "image": "assets/posts/ahmet-hayri-bey-yalisi.webp",
+      "plateCaption": "Hacı Ahmet Hayri Bey Yalısı / Barış Manço Caddesi, Kanlıca",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/p/DGZ1mhHo9UL/",
+      "quote": "İtalya’dan mimar olarak dönen genç George, mesleğindeki ilk büyük eserini Kanlıca kıyısında verdi.",
+      "excerpt": "Adile Sultan Kethüdası Mehmet Muhtar Bey’in torunu Hacı Ahmet Hayri Bey, yalıyı yeniletmek için emektar Rum Kosti Kalfa’nın İtalya’da mimarlık okuyan oğlu George’un mezuniyetini bir yıl bekledi; ortaya çıkan zarif yalı Cumhuriyet yıllarında Atatürk’ü de ağırladı.",
+      "thenNow": {
+        "then": "Genç bir mimarın İtalyan Rönesans ve Osmanlı ahşap geleneğini buluşturduğu sahilhane.",
+        "now": "Kanlıca sahilinde özenle restore edilerek korunan tarihi yalı."
+      },
+      "pinned": false,
+      "number": 41
     },
     {
       "id": "hayati-hassid-pasa-1886",
@@ -972,11 +1284,11 @@ window.ESKIDEN_DATA = {
         "now": "Osmanlı saray fotoğrafları arasında merakla incelenen nadir insan hikâyelerinden biri."
       },
       "pinned": false,
-      "number": 30
+      "number": 42
     },
     {
       "id": "goztepe-tutuncu-1888",
-      "number": 31,
+      "number": 43,
       "title": "Cibali’den Göztepe’ye Uzanan Bir Hayat: Tütüncü Mehmet Efendi",
       "subtitle": "Elinde teraziyle İstanbul sokaklarından Kadıköy’ün kalbine uzanan vefa öyküsü",
       "semt": "Göztepe, Kadıköy",
@@ -1002,7 +1314,7 @@ window.ESKIDEN_DATA = {
     },
     {
       "id": "sutluce-1890",
-      "number": 32,
+      "number": 44,
       "title": "Sütlüce… Bir Zamanlar Haliç’in Kıyısında Başka Bir İstanbul Vardı",
       "subtitle": "Sébah & Joaillier objektifinden 1890 yılında Halıcıoğlu ve Sütlüce sahili",
       "semt": "Sütlüce & Halıcıoğlu, Haliç",
@@ -1050,7 +1362,7 @@ window.ESKIDEN_DATA = {
         "now": "Tarihi köşkleri, kütüphaneleri ve çam korularıyla İstanbul’un nefes aldığı Prens Adaları mirası."
       },
       "pinned": false,
-      "number": 33
+      "number": 45
     },
     {
       "id": "ahmet-mithat-yalisi-1892",
@@ -1076,7 +1388,7 @@ window.ESKIDEN_DATA = {
         "now": "Beykoz Yalıköy sahilinde edebiyat tarihimizin simgesi olarak varlığını sürdüren sahilhane."
       },
       "pinned": false,
-      "number": 34
+      "number": 46
     },
     {
       "id": "hasanpasa-gazhanesi-1892",
@@ -1102,11 +1414,11 @@ window.ESKIDEN_DATA = {
         "now": "Kütüphanesi, tiyatro sahneleri ve sergileriyle yaşayan örnek endüstri mirası Müze Gazhane."
       },
       "pinned": false,
-      "number": 35
+      "number": 47
     },
     {
       "id": "elmasyan-yalisi-1895",
-      "number": 36,
+      "number": 48,
       "title": "Elmasyan Yalısı: Bir Yalıdan Daha Fazlası",
       "subtitle": "Meserburnu’nda Art Nouveau ahşap zarafet, istihbarat ve esrarlı yıllar",
       "semt": "Meserburnu, Sarıyer",
@@ -1129,6 +1441,32 @@ window.ESKIDEN_DATA = {
         "now": "Önünden geçen kazıklı sahil yoluyla denizden koparılmış olsa da Meserburnu’nda zamana direnen yorgun ahşap mücevher."
       },
       "pinned": true
+    },
+    {
+      "id": "dogan-apartmani-1894",
+      "title": "Galata’nın Sessiz Sarayı: Serdar-ı Ekrem Doğan Apartmanı",
+      "subtitle": "1890’larda Belçikalı Helbig ailesinden Kazım Taşkent’in ‘Doğan’ yadigârına",
+      "semt": "Serdar-ı Ekrem Sokak, Galata",
+      "region": "pera",
+      "regionLabel": "Pera & Şişli",
+      "eraGroup": "ottoman",
+      "eraLabel": "17.–19. Yüzyıl · Osmanlı İzleri",
+      "yearSort": 1894,
+      "yearDisplay": "1892 – 1942",
+      "mediaType": "Mimari Hafıza Arşivi",
+      "lat": 41.0268,
+      "lng": 28.9756,
+      "image": "assets/posts/dogan-apartmani.webp",
+      "plateCaption": "Doğan Apartmanı (eski Botter / Helbig Apartmanı) / Serdar-ı Ekrem, Galata",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/p/DKERhzRobVL/",
+      "quote": "Sadece sarı taşlardan değil; nice aydınların fikirlerinden, sanatın ve hüzünlü bir baba sevgisinden örülmüş yaşam alanı.",
+      "excerpt": "Galata Kulesi yakınında U-planlı iç avlusuyla İtalyan saraylarını andıran anıtsal yapı, 1942’de Yapı Kredi’nin kurucusu Kazım Taşkent tarafından satın alındı ve İsviçre Alpleri’nde çığ altında kalarak genç yaşta vefat eden oğlu Doğan’ın adıyla ölümsüzleştirildi.",
+      "thenNow": {
+        "then": "Prusya Sefareti komşuluğunda yükselen 19. yüzyıl sonu Avrupai konut mimarisi.",
+        "now": "Sarı cephesi, yeşil panjurları ve sanatçı sakinleriyle Galata’nın en ikonik apartmanı."
+      },
+      "pinned": false,
+      "number": 49
     },
     {
       "id": "semseddin-sami-kosku-1894",
@@ -1154,7 +1492,33 @@ window.ESKIDEN_DATA = {
         "now": "Apartmanlaşmayla ortadan kalkan, ancak Caddebostan kültür belleğinde saygıyla anılan kayıp mekân."
       },
       "pinned": false,
-      "number": 37
+      "number": 50
+    },
+    {
+      "id": "marki-necip-bey-yalisi-1895",
+      "title": "Bir Aşk Uğruna Boğaz’a Yerleşen Fransız Asilzadesi: Marki Necip Bey Yalısı",
+      "subtitle": "Melike Aliye Hanım’a âşık olup Müslüman olan Fransız markinin Kanlıca sahilhanesi",
+      "semt": "Kanlıca – Anadoluhisarı Körfezi",
+      "region": "anadolu",
+      "regionLabel": "Anadolu & Adalar",
+      "eraGroup": "ottoman",
+      "eraLabel": "17.–19. Yüzyıl · Osmanlı İzleri",
+      "yearSort": 1895,
+      "yearDisplay": "1890 – 1900",
+      "mediaType": "Fotoğraf Arşivi",
+      "lat": 41.0915,
+      "lng": 29.066,
+      "image": "assets/posts/marki-necip-bey.webp",
+      "plateCaption": "Marki Ahmet Necip Bey Yalısı / Körfez Caddesi, Kanlıca",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/p/DM4cZ6rNR4C/",
+      "quote": "Aşkı uğruna Ahmet Necip adını alan Fransız markinin yalısı, Boğaz’ın en romantik öykülerinden birini taşır.",
+      "excerpt": "1890’larda İstanbul’da Melike Aliye Hanım’a gönlünü kaptırarak Müslüman olan ve Ahmet Necip adını alan Fransız markinin Körfez Caddesi’nde yaptırdığı Art Nouveau bezemeli yalı, arkasındaki koruya bağlanan eski köprüsüyle masalsı bir Boğaz hatırasıdır.",
+      "thenNow": {
+        "then": "Arka korudaki kışlık köşke özel köprüyle bağlanan dantel işlemeli yalı.",
+        "now": "Körfez Caddesi üzerinde zarif cephesini koruyan tescilli Boğaziçi yalısı."
+      },
+      "pinned": false,
+      "number": 51
     },
     {
       "id": "tarabya-summer-palace-1895",
@@ -1180,11 +1544,11 @@ window.ESKIDEN_DATA = {
         "now": "Yıkılarak tarihe karışan, yalnızca dönem kartpostallarında ve seyahatnamelerde yaşayan Tarabya efsanesi."
       },
       "pinned": false,
-      "number": 38
+      "number": 52
     },
     {
       "id": "cagaloglu-pembe-kosk-1896",
-      "number": 39,
+      "number": 53,
       "title": "Cağaloğlu’nda Bir Hafıza Yolculuğu: Münif Paşa Konağı’ndan Pembe Köşk’e",
       "subtitle": "Bâb-ı Âli yokuşunda yalnızca satırlarda ve fotoğraflarda kalan bir konak",
       "semt": "Cağaloğlu, Eminönü / Fatih",
@@ -1232,11 +1596,37 @@ window.ESKIDEN_DATA = {
         "now": "Boğaz vapurlarından hâlâ hayranlıkla izlenen Çengelköy’ün simge Kuleli Yalısı."
       },
       "pinned": false,
-      "number": 40
+      "number": 54
+    },
+    {
+      "id": "afif-pasa-yalisi-1898",
+      "title": "Agatha Christie’nin Misafir Olduğu Beyaz Saray: Afif Paşa Yalısı",
+      "subtitle": "Yeniköy’de Mimar Alexandre Vallaury imzası ve fırtınalı hayatlar",
+      "semt": "Yeniköy – İstinye, Sarıyer",
+      "region": "bogaz",
+      "regionLabel": "Boğaziçi & Sarıyer",
+      "eraGroup": "ottoman",
+      "eraLabel": "17.–19. Yüzyıl · Osmanlı İzleri",
+      "yearSort": 1898,
+      "yearDisplay": "1890 – 1900",
+      "mediaType": "Fotoğraf Arşivi",
+      "lat": 41.1162,
+      "lng": 29.0672,
+      "image": "assets/posts/afif-pasa-yalisi.webp",
+      "plateCaption": "Afif Paşa (Muhayyeş) Yalısı / Mimar Alexandre Vallaury, Yeniköy",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/p/DGH4ZXStagI/",
+      "quote": "Yalnızca Vallaury imzalı kuleli mimarisiyle değil, Agatha Christie’yi ağırlayan gizemli yıllarıyla da ünlüdür.",
+      "excerpt": "İlk yapısını Mustafa Reşid Paşa’nın kızı Ferendiz Hanım’ın kullandığı, 20. yüzyıl başında Afif Paşa tarafından Mimar Alexandre Vallaury’ye bembeyaz eklektik saray üslubunda yeniletilen yalı, Mısırlı Prenses İffet Hasan ve Misbah Muhayyeş dönemlerinde Agatha Christie’yi de konuk etti.",
+      "thenNow": {
+        "then": "Arka korudaki Mehtabiye Köşkü’yle bütünleşen kuleli beyaz Boğaz sarayı.",
+        "now": "Türk dizilerinden ve Boğaz turlarından herkesin tanıdığı Yeniköy’ün en görkemli yalılarından biri."
+      },
+      "pinned": false,
+      "number": 55
     },
     {
       "id": "bulgar-hastanesi-1898",
-      "number": 41,
+      "number": 56,
       "title": "Şişli’de Bir Şifa Mabedi: İstanbul Bulgar Hastanesi",
       "subtitle": "Sultan fermanıyla yükselen kırmızı-beyaz taş mimari ve 120 yıllık şifa öyküsü",
       "semt": "Darülaceze Caddesi, Şişli",
@@ -1284,7 +1674,7 @@ window.ESKIDEN_DATA = {
         "now": "Salt Galata (eski Osmanlı Bankası), Pera Palas ve Arkeoloji Müzesi olarak şehrin en değerli kültür yapıları."
       },
       "pinned": false,
-      "number": 42
+      "number": 57
     },
     {
       "id": "kalamis-ikiz-kosk-1899",
@@ -1310,7 +1700,7 @@ window.ESKIDEN_DATA = {
         "now": "Apartmanlaşma sürecinde özgün dokusunu yitiren, eski Kadıköy kartpostallarının unutulmaz yapısı."
       },
       "pinned": false,
-      "number": 43
+      "number": 58
     },
     {
       "id": "macka-cesmesi-1901",
@@ -1336,7 +1726,7 @@ window.ESKIDEN_DATA = {
         "now": "Maçka Parkı teleferik girişinde ağaçlar altında korunan zarif D’Aronco eseri."
       },
       "pinned": false,
-      "number": 44
+      "number": 59
     },
     {
       "id": "nadir-aga-goztepe-1901",
@@ -1362,7 +1752,59 @@ window.ESKIDEN_DATA = {
         "now": "Göztepe’de Nadir Ağa Sokak adıyla ve hatıratlarıyla hatırlanan yakın tarih siması."
       },
       "pinned": false,
-      "number": 45
+      "number": 60
+    },
+    {
+      "id": "bahriyeli-sedat-bey-yalisi-1902",
+      "title": "Anadoluhisarı’nda Manolya Kokulu Miras: Bahriyeli Sedat Bey Yalısı",
+      "subtitle": "Körfez Caddesi’nde aşı boyalı cumbaları ve manolya bahçesiyle yaşayan yalı",
+      "semt": "Anadoluhisarı, Beykoz",
+      "region": "anadolu",
+      "regionLabel": "Anadolu & Adalar",
+      "eraGroup": "republic",
+      "eraLabel": "1900–1938 · Cumhuriyet’e Doğru",
+      "yearSort": 1902,
+      "yearDisplay": "1900’ler Başı",
+      "mediaType": "Fotoğraf Arşivi",
+      "lat": 41.0862,
+      "lng": 29.0668,
+      "image": "assets/posts/bahriyeli-sedat-bey.webp",
+      "plateCaption": "Bahriyeli Sedat Bey (Manolyalı) Yalısı / Anadoluhisarı, Beykoz",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/p/DPqCmwXCAqY/",
+      "quote": "Bahçesindeki asırlık manolya ağacı nedeniyle ‘Manolyalı Yalı’ adıyla da gönüllere yerleşen sahilhane.",
+      "excerpt": "Anadoluhisarı Körfez Caddesi üzerinde yükselen Bahriyeli Sedat Bey Yalısı, geleneksel Osmanlı ahşap işçiliğini barok ve ampir çizgilerle harmanlayan cephesi sayesinde Boğaz’ın en zarif yapılarından biri olarak günümüze ulaştı.",
+      "thenNow": {
+        "then": "Bahriye subayı Sedat Bey ailesinin kayıklarla yanaştığı manolyalı sahilhane.",
+        "now": "Anadoluhisarı kıyısında özenle korunan ve dönem yapımlarına da ev sahipliği yapan tarihi yalı."
+      },
+      "pinned": false,
+      "number": 61
+    },
+    {
+      "id": "ahmet-faruki-parfum-1903",
+      "title": "Osmanlı’dan Cumhuriyet’e Güzel Kokunun Öncüsü: Ahmet Farukî",
+      "subtitle": "Sirkeci ve Beyoğlu’nda gül, amber ve yaseminden yerli parfümeri sanayiine",
+      "semt": "Sirkeci & Sultanhamam, Fatih",
+      "region": "yarimada",
+      "regionLabel": "Tarihi Yarımada & Marmara",
+      "eraGroup": "republic",
+      "eraLabel": "1900–1938 · Cumhuriyet’e Doğru",
+      "yearSort": 1903,
+      "yearDisplay": "1890’lar – 1930’lar",
+      "mediaType": "İktisat & Kültür Arşivi",
+      "lat": 41.0156,
+      "lng": 28.9742,
+      "image": "assets/posts/ahmet-faruki-parfum.webp",
+      "plateCaption": "Ahmet Farukî Itriyat ve Parfümeri Şişeleri / Eski İstanbul",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/p/DOAm2QJDJXk/",
+      "quote": "Yerli ıtriyat üretiminin ve zarif İstanbul kokularının hafızasında kalıcı iz bırakan bir girişimci.",
+      "excerpt": "Avrupa’dan ithal parfümlerin vitrinleri doldurduğu yıllarda kendi laboratuvarında ürettiği kolonya, losyon ve esanslarla Uluslararası Sergilerde altın madalyalar kazanan Ahmet Farukî, İstanbul’un koku kültürünü sanayiye dönüştüren öncü isim oldu.",
+      "thenNow": {
+        "then": "Kristal şişelerde lavanta, gül ve altın damlası kolonyaların satıldığı Sirkeci ve Beyoğlu ıtriyatçıları.",
+        "now": "Koleksiyonerlerin özenle sakladığı Osmanlıca-Türkçe etiketli antika Farukî şişeleri."
+      },
+      "pinned": false,
+      "number": 62
     },
     {
       "id": "yandan-carkli-bogaz-1904",
@@ -1388,7 +1830,7 @@ window.ESKIDEN_DATA = {
         "now": "İstanbul’un deniz tutkusunu yaşatmayı sürdüren asırlık Şehir Hatları geleneği."
       },
       "pinned": false,
-      "number": 46
+      "number": 63
     },
     {
       "id": "frej-apartmani-1905",
@@ -1414,7 +1856,33 @@ window.ESKIDEN_DATA = {
         "now": "Şişhane Meydanı’na bakan heybetli taş cephesiyle restore edilerek kültür-sanat ve eğitim mekânı olarak yaşayan anıt yapı."
       },
       "pinned": false,
-      "number": 47
+      "number": 64
+    },
+    {
+      "id": "villa-tarabya-daronco-1905",
+      "title": "Tarabya’da Bir D’Aronco Başyapıtı: İtalya Yazlık Sefarethanesi (Villa Tarabya)",
+      "subtitle": "1905’te Raimondo D’Aronco’nun Boğaz rüzgârına göre çizdiği Art Nouveau saray",
+      "semt": "Tarabya Sahili, Sarıyer",
+      "region": "bogaz",
+      "regionLabel": "Boğaziçi & Sarıyer",
+      "eraGroup": "republic",
+      "eraLabel": "1900–1938 · Cumhuriyet’e Doğru",
+      "yearSort": 1905,
+      "yearDisplay": "1896 – 1906",
+      "mediaType": "Mimari Hafıza Arşivi",
+      "lat": 41.1358,
+      "lng": 29.0568,
+      "image": "assets/posts/villa-tarabya-daronco.webp",
+      "plateCaption": "İtalya Büyükelçiliği Yazlık Binası (Villa Tarabya) / Raimondo D’Aronco, 1906",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/p/DNclelxIhUv/",
+      "quote": "Udine Kent Müzesi’nde 114 özgün çizimi saklanan Villa Tarabya, D’Aronco’nun Boğaz’daki en şiirsel imzasıdır.",
+      "excerpt": "II. Abdülhamid’in İtalya Kralı III. Vittorio Emanuele’ye armağan ettiği arsa üzerinde 1905–1906’da Raimondo D’Aronco tarafından klasik Türk evi çıkmalarıyla İtalyan Art Nouveau üslubu birleştirilerek inşa edilen yapı, dünya mimarlık literatüründe başyapıt kabul edilir.",
+      "thenNow": {
+        "then": "Geniş saçakları ve Boğaz’a açılan localarıyla diplomatik yaz davetlerinin gözdesi.",
+        "now": "Tarabya kıyısında kapsamlı restorasyonla yeniden canlanmayı bekleyen eşsiz D’Aronco mirası."
+      },
+      "pinned": false,
+      "number": 65
     },
     {
       "id": "bebek-asiyan-1906",
@@ -1440,7 +1908,7 @@ window.ESKIDEN_DATA = {
         "now": "Aşiyan Müzesi ve tarihi Mısır Konsolosluğu binasıyla korunan eşsiz Boğaziçi silüeti."
       },
       "pinned": false,
-      "number": 48
+      "number": 66
     },
     {
       "id": "tarabya-tokatliyan-1906",
@@ -1466,7 +1934,7 @@ window.ESKIDEN_DATA = {
         "now": "1954 yangınının ardından aynı koyda yükselen modern Büyük Tarabya Oteli."
       },
       "pinned": false,
-      "number": 49
+      "number": 67
     },
     {
       "id": "haydarpasa-gari-1908",
@@ -1492,7 +1960,7 @@ window.ESKIDEN_DATA = {
         "now": "Arkeopark ve kültür-sanat restorasyonuyla yeniden İstanbullularla buluşmaya hazırlanan anıtsal gar."
       },
       "pinned": false,
-      "number": 50
+      "number": 68
     },
     {
       "id": "bakirkoy-makrikoy-1909",
@@ -1518,7 +1986,33 @@ window.ESKIDEN_DATA = {
         "now": "İstanbul’un en hareketli yerleşim ve ticaret merkezlerinden Bakırköy."
       },
       "pinned": false,
-      "number": 51
+      "number": 69
+    },
+    {
+      "id": "huseyin-kazim-kadri-yalisi-1909",
+      "title": "Mimar Kemaleddin İmzalı Bir Boğaz Eseri: Hüseyin Kâzım Kadri Yalısı",
+      "subtitle": "Beylerbeyi Yalıboyu’nda ‘Büyük Türk Lügati’ yazarının zarif sahilhanesi",
+      "semt": "Beylerbeyi, Üsküdar",
+      "region": "anadolu",
+      "regionLabel": "Anadolu & Adalar",
+      "eraGroup": "republic",
+      "eraLabel": "1900–1938 · Cumhuriyet’e Doğru",
+      "yearSort": 1909,
+      "yearDisplay": "1900’ler Başı",
+      "mediaType": "Fotoğraf Arşivi",
+      "lat": 41.0462,
+      "lng": 29.0435,
+      "image": "assets/posts/huseyin-kazim-kadri.webp",
+      "plateCaption": "Hüseyin Kâzım Kadri Yalısı / Mimar Kemaleddin Bey, Beylerbeyi",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/p/DQiwfS6jMja/",
+      "quote": "Beylerbeyi Yalıboyu Caddesi üzerindeki bu zarif yalı, Birinci Ulusal Mimarlık ustası Mimar Kemaleddin Bey tarafından inşa edildi.",
+      "excerpt": "Tanin gazetesi kurucularından, devlet adamı ve dört ciltlik ‘Büyük Türk Lügati’ müellifi Hüseyin Kâzım Kadri Bey için Mimar Kemaleddin Bey tarafından tasarlanan Beylerbeyi’ndeki yalı, neoklasik Türk mimarisinin sivil kıyı yapılarındaki nadir örneklerindendir.",
+      "thenNow": {
+        "then": "Edebiyat ve siyaset sohbetlerinin yapıldığı Mimar Kemaleddin imzalı Beylerbeyi sahilhanesi.",
+        "now": "Yalıboyu Caddesi’nde Mimar Kemaleddin’in Boğaz’daki kıymetli imzalarından biri olarak anılan yapı."
+      },
+      "pinned": false,
+      "number": 70
     },
     {
       "id": "theodosius-surlari-1910",
@@ -1544,7 +2038,7 @@ window.ESKIDEN_DATA = {
         "now": "UNESCO Dünya Mirası Listesi’nde yer alan ve yürüyüş rotalarıyla korunan Tarihi Yarımada kara surları."
       },
       "pinned": false,
-      "number": 52
+      "number": 71
     },
     {
       "id": "misir-apartmani-1910",
@@ -1570,7 +2064,7 @@ window.ESKIDEN_DATA = {
         "now": "Çağdaş sanat galerileri ve kültür katlarıyla İstiklal Caddesi’nin en canlı miras yapılarından biri."
       },
       "pinned": false,
-      "number": 53
+      "number": 72
     },
     {
       "id": "perili-kosk-1911",
@@ -1596,7 +2090,7 @@ window.ESKIDEN_DATA = {
         "now": "Özgün cephesi korunarak restore edilen ve hafta sonları Borusan Contemporary çağdaş sanat müzesi olarak gezilen yapı."
       },
       "pinned": false,
-      "number": 54
+      "number": 73
     },
     {
       "id": "letafet-apartmani-1914",
@@ -1622,7 +2116,7 @@ window.ESKIDEN_DATA = {
         "now": "Yol genişletme çalışmalarında yıkılarak yalnız tiyatro tarihimizde ve siyah-beyaz fotoğraflarda kalan hafıza mekânı."
       },
       "pinned": false,
-      "number": 55
+      "number": 74
     },
     {
       "id": "kaybolan-meslekler-1915",
@@ -1648,7 +2142,33 @@ window.ESKIDEN_DATA = {
         "now": "Yalnızca kış gecelerinde Vefa bozasında ve nostaljik fotoğraf albümlerinde yaşayan kayıp meslekler."
       },
       "pinned": false,
-      "number": 56
+      "number": 75
+    },
+    {
+      "id": "isgal-istanbul-vaka-1919",
+      "title": "Mütareke Karanlığında Beyoğlu: İşgal İstanbul’unun Kriminal Hafızası",
+      "subtitle": "1918–1920 işgal kargaşasında sarsılan Pera ve polis kayıtlarına geçen ilk seri vakalar",
+      "semt": "Tarlabaşı & Taksim, Beyoğlu",
+      "region": "pera",
+      "regionLabel": "Pera & Şişli",
+      "eraGroup": "republic",
+      "eraLabel": "1900–1938 · Cumhuriyet’e Doğru",
+      "yearSort": 1919,
+      "yearDisplay": "1918 – 1920",
+      "mediaType": "Basın & Asayiş Arşivi",
+      "lat": 41.0378,
+      "lng": 28.9812,
+      "image": "assets/posts/isgal-istanbul-vaka.webp",
+      "plateCaption": "Mütareke ve İşgal Yıllarında Beyoğlu Sokakları (1918–1920)",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/p/DQQ7lyPjX-z/",
+      "quote": "Birinci Dünya Savaşı bitmiş ve İstanbul işgal edilmişti; sokaklarda kargaşa, belirsizlik ve korku hüküm sürüyordu.",
+      "excerpt": "Çok uluslu işgal kuvvetlerinin denetimindeki 1918–1920 İstanbul’unda otorite boşluğunun yarattığı karanlık atmosfer, dönemin gazetelerinde ve polis arşivlerinde kentin en çalkantılı asayiş dosyaları olarak yer aldı.",
+      "thenNow": {
+        "then": "İşgal devriyelerinin ve karartma gecelerinin gölgesindeki 1919 Pera sokakları.",
+        "now": "Dönemin sararmış gazete koleksiyonlarında okunan Mütareke İstanbul’u belgeseli."
+      },
+      "pinned": false,
+      "number": 76
     },
     {
       "id": "afife-jale-selahattin-1920",
@@ -1674,7 +2194,7 @@ window.ESKIDEN_DATA = {
         "now": "Ortaköy Afife Jale Sahnesi ve tiyatro ödülleriyle adı ölümsüzleşen Cumhuriyet öncüsü."
       },
       "pinned": false,
-      "number": 57
+      "number": 77
     },
     {
       "id": "maksim-frederick-thomas-1921",
@@ -1700,7 +2220,33 @@ window.ESKIDEN_DATA = {
         "now": "Yıllar boyu Zeki Müren’den Müzeyyen Senar’a dev sanatçıları ağırladıktan sonra tarihe karışan Taksim Maksim hafızası."
       },
       "pinned": false,
-      "number": 58
+      "number": 78
+    },
+    {
+      "id": "cordova-apartmani-1922",
+      "title": "Beyoğlu’nda 1922 Tarihli Bir Zarafet: Cordova Frères Apartmanı",
+      "subtitle": "Kapısındaki Osmanlıca-Fransızca kitabesi ve ‘CF’ ferforjeleriyle Meşrutiyet Caddesi tanığı",
+      "semt": "Galatasaray – Meşrutiyet Cd., Beyoğlu",
+      "region": "pera",
+      "regionLabel": "Pera & Şişli",
+      "eraGroup": "republic",
+      "eraLabel": "1900–1938 · Cumhuriyet’e Doğru",
+      "yearSort": 1922,
+      "yearDisplay": "1922",
+      "mediaType": "Mimari Hafıza Arşivi",
+      "lat": 41.0319,
+      "lng": 28.9756,
+      "image": "assets/posts/cordova-apartmani-1922.webp",
+      "plateCaption": "Cordova Apartmanı (1922) / Meşrutiyet Caddesi No: 64, Beyoğlu",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/p/DLwYAmtNBW6/",
+      "quote": "Kapı girişine işlenmiş 1922 tarihi ile Fransızca ve Osmanlıca apartman ismi ilk bakışta sizi bir asır geriye götürür.",
+      "excerpt": "Galatasaray Lisesi yakınında Meşrutiyet Caddesi üzerinde yükselen beş katlı Cordova Biraderler Apartmanı, ‘CF’ monogramlı dökme demir kapısı, ferforje balkonları ve çok dilli kitabesiyle geçiş dönemi Pera mimarisinin en özgün örneklerindendir.",
+      "thenNow": {
+        "then": "1922 İstanbul’unda hem Osmanlıca hem Fransızca tabelasıyla açılan şık Pera apartmanı.",
+        "now": "Özgün demir kapısı ve cephe süslemeleriyle Meşrutiyet Caddesi’nde dimdik ayakta duran miras."
+      },
+      "pinned": false,
+      "number": 79
     },
     {
       "id": "kurtulus-6-ekim-1923",
@@ -1726,7 +2272,7 @@ window.ESKIDEN_DATA = {
         "now": "Her 6 Ekim’de İstanbul’un dört bir yanında minnetle kutlanan Kurtuluş Günü."
       },
       "pinned": false,
-      "number": 59
+      "number": 80
     },
     {
       "id": "sami-gunzberg-1924",
@@ -1752,7 +2298,7 @@ window.ESKIDEN_DATA = {
         "now": "Tarih araştırmalarına ve biyografilere konu olan yakın çağ İstanbul’unun en ilginç simalarından biri."
       },
       "pinned": false,
-      "number": 60
+      "number": 81
     },
     {
       "id": "goksu-1920s-film",
@@ -1778,11 +2324,11 @@ window.ESKIDEN_DATA = {
         "now": "Anadoluhisarı ile Küçüksu arasında nostaljik tekne ve kıyı dokusunu sürdüren tarihi dere ağzı."
       },
       "pinned": false,
-      "number": 61
+      "number": 82
     },
     {
       "id": "uskumru-1920s",
-      "number": 62,
+      "number": 83,
       "title": "100 Yıl Önce İstanbul: Boğaz’ın Efendileri ve Uskumru Akını",
       "subtitle": "1924–1928 İtalyan LUCE arşivinden Büyükdere ve Sarıyer dalyan balıkçıları",
       "semt": "Büyükdere & Sarıyer Açıkları",
@@ -1830,7 +2376,7 @@ window.ESKIDEN_DATA = {
         "now": "Yalnızca tek tük dalyan izinde ve arşiv filmlerinde yaşayan eski Boğaz balıkçılığı."
       },
       "pinned": false,
-      "number": 63
+      "number": 84
     },
     {
       "id": "oncu-kadinlar-1928",
@@ -1856,7 +2402,33 @@ window.ESKIDEN_DATA = {
         "now": "Açtıkları yolda yürüyen milyonlarca kadına ilham vermeyi sürdüren toplumsal miras."
       },
       "pinned": false,
-      "number": 64
+      "number": 85
+    },
+    {
+      "id": "bogaz-donmasi-1929",
+      "title": "1929 Karakışı ve İstanbul Boğazı’nın Buz Tuttuğu Günler",
+      "subtitle": "1 Mart 1929 gecesi Karadeniz’den akıp Boğaz’ı kaplayan dev buz kütleleri ve Tatavla yangını",
+      "semt": "Ortaköy – Arnavutköy Boğaz Hattı & Kurtuluş",
+      "region": "bogaz",
+      "regionLabel": "Boğaziçi & Sarıyer",
+      "eraGroup": "republic",
+      "eraLabel": "1900–1938 · Cumhuriyet’e Doğru",
+      "yearSort": 1929,
+      "yearDisplay": "Ocak – Mart 1929",
+      "mediaType": "Basın & Fotoğraf Arşivi",
+      "lat": 41.0535,
+      "lng": 29.0315,
+      "image": "assets/posts/bogaz-donmasi-1929.webp",
+      "plateCaption": "Mart 1929’da Buz Kütleleriyle Kaplanan İstanbul Boğazı",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/p/DGSXwC-uAuN/",
+      "quote": "1 Mart gecesi Tuna’dan kopup gelen dev buz kütleleri İstanbul Boğazı’nı baştan başa kapladı.",
+      "excerpt": "55 gün süren efsanevi 1929 kışında kar kalınlığı metreleri buldu, trenler ve tramvaylar durdu; 21 Ocak’ta sular donduğu için söndürülemeyen büyük Tatavla yangını sonrası semt ‘Kurtuluş’ adını aldı ve Mart başında İstanbullular Boğaz’daki buz kütlelerinin üzerinde yürüdü.",
+      "thenNow": {
+        "then": "İnsanların buz kütleleri üzerinde fotoğraf çektirdiği unutulmaz Mart 1929 Boğaz’ı.",
+        "now": "1954 kışıyla birlikte İstanbul meteoroloji tarihinin en olağanüstü doğa olayı olarak anılan kış."
+      },
+      "pinned": false,
+      "number": 86
     },
     {
       "id": "satvet-lutfi-tozan-1929",
@@ -1882,7 +2454,7 @@ window.ESKIDEN_DATA = {
         "now": "Romanlara ve tarih belgesellerine ilham veren sıra dışı İstanbul portresi."
       },
       "pinned": false,
-      "number": 65
+      "number": 87
     },
     {
       "id": "feyziati-bogazici-lisesi-1930",
@@ -1908,7 +2480,7 @@ window.ESKIDEN_DATA = {
         "now": "Sahil yolu istimlaki sonrası anılarda ve mezunlarının hatıratlarında yaşayan efsanevi lise."
       },
       "pinned": false,
-      "number": 66
+      "number": 88
     },
     {
       "id": "ihap-hulusi-gorey-1930",
@@ -1934,7 +2506,7 @@ window.ESKIDEN_DATA = {
         "now": "Müzelerde ve koleksiyonlarda baş tacı edilen Türk grafik tasarımının kurucu mirası."
       },
       "pinned": false,
-      "number": 67
+      "number": 89
     },
     {
       "id": "cemil-topuzlu-ipar-kosku-1932",
@@ -1960,7 +2532,7 @@ window.ESKIDEN_DATA = {
         "now": "Korusu yapılaşmaya açılsa da ana köşk binası Caddebostan’da restore edilerek korunan tarihi miras."
       },
       "pinned": false,
-      "number": 68
+      "number": 90
     },
     {
       "id": "burhanettin-sezerar-yalisi-1933",
@@ -1986,7 +2558,33 @@ window.ESKIDEN_DATA = {
         "now": "Yeniköy kıyısında sakin beyaz cephesini özenle korumayı başaran tarihi yalı."
       },
       "pinned": false,
-      "number": 69
+      "number": 91
+    },
+    {
+      "id": "hulusi-behcet-yalisi-1934",
+      "title": "Yeniköy’de Üç İsimli Bir Bilim ve Tarih Evi: Dr. Hulusi Behçet Yalısı",
+      "subtitle": "Çaycı İstapan’dan dünya tıp tarihine geçen Türk hekimi Hulusi Behçet’e",
+      "semt": "Yeniköy Köybaşı, Sarıyer",
+      "region": "bogaz",
+      "regionLabel": "Boğaziçi & Sarıyer",
+      "eraGroup": "republic",
+      "eraLabel": "1900–1938 · Cumhuriyet’e Doğru",
+      "yearSort": 1934,
+      "yearDisplay": "19. Yüzyıl / 1930’lar",
+      "mediaType": "Fotoğraf Arşivi",
+      "lat": 41.1232,
+      "lng": 29.0712,
+      "image": "assets/posts/hulusi-behcet-yalisi.webp",
+      "plateCaption": "Çaycı İstapan / Prof. Dr. Hulusi Behçet Yalısı / Yeniköy, Sarıyer",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/p/DO2rQKbDJJr/",
+      "quote": "Tarih boyunca Çaycı İstapan, Dr. Hulusi Behçet ve Necati Aslan Yalısı adlarıyla Boğaz belleğine kazındı.",
+      "excerpt": "Kanuni devrinden beri imar edilen Yeniköy’ün Köybaşı Caddesi üzerindeki zarif yalı, 1937’de kendi adıyla anılan ‘Behçet Hastalığı’nı dünya tıp literatürüne kazandıran büyük Türk dermatoloğu Ord. Prof. Dr. Hulusi Behçet’in de yaşadığı ev olarak bilim tarihimizde yer aldı.",
+      "thenNow": {
+        "then": "Boğaz sularına bakan çalışma odasında dünya çapında tıp araştırmalarının kaleme alındığı sahilhane.",
+        "now": "Yeniköy sahilinde üç ayrı dönemin hatırasını taşıyan tarihi yalı."
+      },
+      "pinned": false,
+      "number": 92
     },
     {
       "id": "rontgen-apartmani-1934",
@@ -2012,7 +2610,7 @@ window.ESKIDEN_DATA = {
         "now": "Kadıköylülerin hafızasında öncü bir bilim kadınının adıyla yaşayan Bahariye durağı."
       },
       "pinned": false,
-      "number": 70
+      "number": 93
     },
     {
       "id": "beyoglu-altin-cag-1935",
@@ -2038,7 +2636,7 @@ window.ESKIDEN_DATA = {
         "now": "Çoğu vitrini değişmiş olsa da pasajlarında hâlâ o altın çağın izlerini saklayan İstiklal Caddesi."
       },
       "pinned": false,
-      "number": 71
+      "number": 94
     },
     {
       "id": "british-pathe-ortakoy-1935",
@@ -2064,7 +2662,7 @@ window.ESKIDEN_DATA = {
         "now": "15 Temmuz Şehitler Köprüsü’yle bütünleşen İstanbul’un en ikonik kartpostal noktası."
       },
       "pinned": false,
-      "number": 72
+      "number": 95
     },
     {
       "id": "nuri-demirag-besiktas-1936",
@@ -2090,11 +2688,37 @@ window.ESKIDEN_DATA = {
         "now": "Beşiktaş Deniz Müzesi komşuluğunda Cumhuriyet sanayi tarihinin en gururlu ve hüzünlü sayfalarından biri."
       },
       "pinned": false,
-      "number": 73
+      "number": 96
+    },
+    {
+      "id": "istanbul-1920-1950-sehir",
+      "title": "1920’den 1950’ye Erken Cumhuriyet İstanbul’u",
+      "subtitle": "İki savaş arası dönemde dingin meydanlar, vapurlar ve değişen kent silüeti",
+      "semt": "Karaköy & Eminönü Rıhtımı",
+      "region": "halic",
+      "regionLabel": "Haliç & Kâğıthane",
+      "eraGroup": "republic",
+      "eraLabel": "1900–1938 · Cumhuriyet’e Doğru",
+      "yearSort": 1937,
+      "yearDisplay": "1920 – 1950",
+      "mediaType": "Tarihi Film Kaydı (Reel)",
+      "lat": 41.0218,
+      "lng": 28.9755,
+      "image": "assets/posts/istanbul-1920-1950.jpg",
+      "plateCaption": "1920–1950 Arası İstanbul Semtleri ve Liman Hayatı Arşiv Filmi",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/reel/DHFfcZLolFS/",
+      "quote": "1920 ile 1950 yılları arasında İstanbul’un farklı semtlerinden süzülen nadir arşiv görüntüleri…",
+      "excerpt": "Cumhuriyet’in ilk on yıllarında İstanbul’un liman ticaretini, şapkalı İstanbulluların doldurduğu Karaköy ve Eminönü meydanlarını ve henüz apartmanlarla kuşatılmamış yedi tepe silüetini bir araya getiren hareketli arşiv belgesi.",
+      "thenNow": {
+        "then": "Nüfusu bir milyonun altındaki dingin, yürüyerek gezilen erken Cumhuriyet İstanbul’u.",
+        "now": "Tarihi yarımada ve Haliç silüetinde korunan camiler ve köprülerle yaşayan kent merkezi."
+      },
+      "pinned": false,
+      "number": 97
     },
     {
       "id": "ataturk-1938",
-      "number": 74,
+      "number": 98,
       "title": "10 Kasım 1938: Fikirlerin Zihnimizde, Işığın Yolumuzda",
       "subtitle": "Dolmabahçe’de duran saatler ve Cumhuriyet’in sönmeyen İstanbul hafızası",
       "semt": "Dolmabahçe, Beşiktaş",
@@ -2142,11 +2766,11 @@ window.ESKIDEN_DATA = {
         "now": "Asırlık ağaçları ve mahalle forumlarıyla Beşiktaş’ın en canlı yeşil buluşma alanı."
       },
       "pinned": false,
-      "number": 75
+      "number": 99
     },
     {
       "id": "haskoy-iskelesi-1940s",
-      "number": 76,
+      "number": 100,
       "title": "Haliç’in Kıyısında Kalan Eski Bir İstanbul Hatırası: Hasköy",
       "subtitle": "Picridion’dan ‘Padişahın Köyü’ Hassköy’e, limon bahçelerinden vapur iskelesine",
       "semt": "Hasköy, Beyoğlu (Haliç)",
@@ -2194,7 +2818,7 @@ window.ESKIDEN_DATA = {
         "now": "Sedad Hakkı Eldem ve Emin Onat imzalı İstanbul Üniversitesi Edebiyat ve Fen Fakülteleri."
       },
       "pinned": false,
-      "number": 77
+      "number": 101
     },
     {
       "id": "sisli-camii-1945",
@@ -2220,11 +2844,11 @@ window.ESKIDEN_DATA = {
         "now": "Şişli Meydanı’nın yoğun kent trafiği ortasında huzurlu avlusuyla yaşayan simge ibadethane."
       },
       "pinned": false,
-      "number": 78
+      "number": 102
     },
     {
       "id": "samatya-sahil-1945",
-      "number": 79,
+      "number": 103,
       "title": "Bir Zamanlar Samatya… Deniz Surların Hemen Dibindeyken",
       "subtitle": "Sahil yolu yapılmadan önce küçük kumsalları, ahşap iskeleleri ve balıkçı tekneleriyle Marmara",
       "semt": "Samatya Sahili, Fatih",
@@ -2272,11 +2896,11 @@ window.ESKIDEN_DATA = {
         "now": "Modern Galata Köprüsü üzerinde olta balıkçıları ve Eminönü’nün hiç dinmeyen insan seli."
       },
       "pinned": false,
-      "number": 80
+      "number": 104
     },
     {
       "id": "bakkal-berber-1948",
-      "number": 81,
+      "number": 105,
       "title": "Bir Bakkal, Bir Berber… Eski Mahallemizin O Güzel Hâli",
       "subtitle": "‘Yaz deftere amcacığım’ güveni ve mahallenin resmî olmayan bakanlığı",
       "semt": "Vefa & Tarihi İstanbul Mahalleleri",
@@ -2324,7 +2948,7 @@ window.ESKIDEN_DATA = {
         "now": "Yalnızca eski tahvillerde ve siyah-beyaz cadde fotoğraflarında rastlanan bir tabela."
       },
       "pinned": false,
-      "number": 82
+      "number": 106
     },
     {
       "id": "spor-ve-sergi-sarayi-1949",
@@ -2350,7 +2974,7 @@ window.ESKIDEN_DATA = {
         "now": "1996’da dönüştürüldüğü Lütfi Kırdar Uluslararası Kongre ve Sergi Sarayı."
       },
       "pinned": false,
-      "number": 83
+      "number": 107
     },
     {
       "id": "kurucesme-komur-depolari-1950",
@@ -2376,11 +3000,37 @@ window.ESKIDEN_DATA = {
         "now": "1980’ler sonrasında temizlenerek yeşil sahil parklarına kavuşan Kuruçeşme kıyısı."
       },
       "pinned": false,
-      "number": 84
+      "number": 108
+    },
+    {
+      "id": "bozdogan-kemeri-1952",
+      "title": "British Movietone Arşivinden 1950’ler: Atatürk Bulvarı ve Bozdoğan Kemeri",
+      "subtitle": "Unkapanı’ndan Saraçhane’ye klasik otomobiller, at arabaları ve 1600 yıllık su kemeri",
+      "semt": "Bozdoğan (Valens) Kemeri, Saraçhane",
+      "region": "yarimada",
+      "regionLabel": "Tarihi Yarımada & Marmara",
+      "eraGroup": "nostalgia",
+      "eraLabel": "1940–1985 · Eski Mahalleler",
+      "yearSort": 1952,
+      "yearDisplay": "1950’ler",
+      "mediaType": "Tarihi Film Kaydı (Reel)",
+      "lat": 41.0159,
+      "lng": 28.9555,
+      "image": "assets/posts/bozdogan-kemeri-1950s.jpg",
+      "plateCaption": "Bozdoğan Kemeri ve Atatürk Bulvarı / 1950’ler British Movietone Kaydı",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/reel/DgZsIT0ub5-/",
+      "quote": "Yolculuğumuzun sonunda karşımıza çıkan tarihî Bozdoğan Kemeri, İstanbul’un yüzyıllara meydan okuyan sessiz tanığıdır.",
+      "excerpt": "British Movietone arşivinden günümüze ulaşan 3 dakikalık bu nadir kayıtta, Henri Prost planıyla yeni açılan Atatürk Bulvarı üzerinde klasik otomobillerle at arabalarının yan yana ilerleyişi ve kemer altından akan 1950’ler İstanbul’u tüm canlılığıyla görülür.",
+      "thenNow": {
+        "then": "Kemerlerinin altından tek tük klasik otomobillerin ve faytonların geçtiği ferah 1950’ler bulvarı.",
+        "now": "Unkapanı ile Aksaray’ı bağlayan yoğun trafik aksının üzerinde tüm heybetiyle yükselen Roma su kemeri."
+      },
+      "pinned": false,
+      "number": 109
     },
     {
       "id": "sariyer-1952",
-      "number": 85,
+      "number": 110,
       "title": "Eski Sarıyer’in 70 Yıllık Sırrı: Sevim Başay’ın Yarım Kalan Hikâyesi",
       "subtitle": "Eylül 1952’de Maden Mahallesi’ni sarsan ve gazetelerden düşmeyen esrar",
       "semt": "Maden Mahallesi, Sarıyer",
@@ -2428,11 +3078,11 @@ window.ESKIDEN_DATA = {
         "now": "Nostaljik İstiklal ve Moda hatları ile modern T1 hattında yeniden canlanan raylı hafıza."
       },
       "pinned": false,
-      "number": 86
+      "number": 111
     },
     {
       "id": "kapalicarsi-1954",
-      "number": 87,
+      "number": 112,
       "title": "İstanbul’un Hafızasında Kara Bir Gece: 1954 Kapalıçarşı Yangını",
       "subtitle": "26 Kasım 1954 saat 22.10’da Kalpakçılar’dan gökyüzüne yükselen alevler",
       "semt": "Kapalıçarşı, Beyazıt / Fatih",
@@ -2480,7 +3130,7 @@ window.ESKIDEN_DATA = {
         "now": "Bir belediye projesinden doğup tüm Türkiye’ye yayılan modern perakende geleneğinin başlangıç noktası."
       },
       "pinned": false,
-      "number": 88
+      "number": 113
     },
     {
       "id": "eptalofos-kahvesi-1955",
@@ -2506,7 +3156,33 @@ window.ESKIDEN_DATA = {
         "now": "Yalnızca romanlarda, şiirlerde ve edebiyat anılarında yaşayan efsanevi buluşma noktası."
       },
       "pinned": false,
-      "number": 89
+      "number": 114
+    },
+    {
+      "id": "unkapani-sarachane-1955",
+      "title": "1950’li Yılların İstanbul’unda Tramvaylar ve Şık Kalabalıklar",
+      "subtitle": "Unkapanı, Saraçhane, Sirkeci ve Beyoğlu’nda zamanı geri saran görüntüler",
+      "semt": "Unkapanı & Sirkeci Hattı",
+      "region": "halic",
+      "regionLabel": "Haliç & Kâğıthane",
+      "eraGroup": "nostalgia",
+      "eraLabel": "1940–1985 · Eski Mahalleler",
+      "yearSort": 1955,
+      "yearDisplay": "1950’ler Ortası",
+      "mediaType": "Tarihi Film Kaydı (Reel)",
+      "lat": 41.0252,
+      "lng": 28.9648,
+      "image": "assets/posts/sarachane-1950s-tramvay.jpg",
+      "plateCaption": "1950’ler Unkapanı Köprüsü, Sirkeci ve Eminönü Tramvayları",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/reel/DPIsbaIjOym/",
+      "quote": "Tramvayların caddelerde ilerlediği, insanların şıklığıyla göz kamaştırdığı 1950’li yılların İstanbul’undayız.",
+      "excerpt": "Unkapanı Atatürk Köprüsü’nden Sirkeci ve Beyoğlu’na uzanan 1950’ler film kayıtları; fötr şapkalı, pardösülü İstanbulluların günlük telaşını ve caddeleri süsleyen eski Türkçe reklam tabelalarını günümüze taşır.",
+      "thenNow": {
+        "then": "Haliç köprüleri üzerinde çan çalarak süzülen tramvaylar ve zarif kent giyimi.",
+        "now": "Haliç Metro Köprüsü ve Unkapanı aksıyla kesintisiz süren iki yaka buluşması."
+      },
+      "pinned": false,
+      "number": 115
     },
     {
       "id": "halit-kivanc-1955",
@@ -2532,7 +3208,7 @@ window.ESKIDEN_DATA = {
         "now": "Spor, müzik ve televizyon tarihimizde sevgi ve özlemle yaşatılan efsanevi çınar."
       },
       "pinned": false,
-      "number": 90
+      "number": 116
     },
     {
       "id": "menderes-imar-1957",
@@ -2558,7 +3234,7 @@ window.ESKIDEN_DATA = {
         "now": "Bugünkü ana ulaşım arterlerimizi oluşturan Vatan, Millet, Kennedy ve Barbaros bulvarları."
       },
       "pinned": false,
-      "number": 91
+      "number": 117
     },
     {
       "id": "kucuksu-plaji-1958",
@@ -2584,7 +3260,7 @@ window.ESKIDEN_DATA = {
         "now": "Müze-saray olarak gezilen Küçüksu Kasrı ve sakin Anadolu Boğazı kıyısı."
       },
       "pinned": false,
-      "number": 92
+      "number": 118
     },
     {
       "id": "eski-istanbul-pastaneleri-1960",
@@ -2610,7 +3286,33 @@ window.ESKIDEN_DATA = {
         "now": "Kadıköy Baylan ve Beyaz Fırın gibi yaşayan çınarların sürdürdüğü iki asırlık tat geleneği."
       },
       "pinned": false,
-      "number": 93
+      "number": 119
+    },
+    {
+      "id": "istanbul-1960s-deniz-gokyuzu",
+      "title": "60 Yıl Önce Denizden ve Gökyüzünden İstanbul (1960’lar)",
+      "subtitle": "Gökdelenlerin henüz ufku kesmediği 1960’lar Boğaz ve Sarayburnu panoraması",
+      "semt": "Sarayburnu & Salacak Açıkları",
+      "region": "yarimada",
+      "regionLabel": "Tarihi Yarımada & Marmara",
+      "eraGroup": "nostalgia",
+      "eraLabel": "1940–1985 · Eski Mahalleler",
+      "yearSort": 1962,
+      "yearDisplay": "1960’lar",
+      "mediaType": "Tarihi Film Kaydı (Reel)",
+      "lat": 41.0168,
+      "lng": 28.9862,
+      "image": "assets/posts/istanbul-1960s-hava.jpg",
+      "plateCaption": "1960’lar İstanbul Hava ve Deniz Çekimleri Arşivi",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/reel/DQMrZ-0DBq7/",
+      "quote": "Yaklaşık altmış yıl önce bir kamera İstanbul’u hem sokaktan hem denizden hem de gökyüzünden kayıt altına aldı.",
+      "excerpt": "1960’lı yıllarda çekilen bu renkli ve siyah-beyaz geçişli arşiv görüntüleri, henüz tek bir Boğaz köprüsünün ve gökdelenin bulunmadığı İstanbul ufkunun ne denli yalın ve şiirsel olduğunu gözler önüne serer.",
+      "thenNow": {
+        "then": "Yalnızca minarelerin, kubbelerin ve Kız Kulesi’nin belirlediği berrak 1960’lar ufuk çizgisi.",
+        "now": "Üç köprüsü ve dev metropol dokusuyla bambaşka bir ölçeğe ulaşan 21. yüzyıl İstanbul’u."
+      },
+      "pinned": false,
+      "number": 120
     },
     {
       "id": "moda-sahili-1962",
@@ -2636,7 +3338,7 @@ window.ESKIDEN_DATA = {
         "now": "Restore edilen tarihi Moda İskelesi, sahil yürüyüş yolu ve yaşayan mahalle kültürü."
       },
       "pinned": false,
-      "number": 94
+      "number": 121
     },
     {
       "id": "eski-vapur-iskeleleri-1963",
@@ -2662,11 +3364,11 @@ window.ESKIDEN_DATA = {
         "now": "Martı sesleri ve çay bardaklarıyla İstanbul’un hâlâ en sevilen ulaşım ritüeli."
       },
       "pinned": false,
-      "number": 95
+      "number": 122
     },
     {
       "id": "rumelihisari-sarki-1965",
-      "number": 96,
+      "number": 123,
       "title": "“Kız Sen İstanbul’un Neresindensin?” — 20 Semt, 20 Eski İstanbul",
       "subtitle": "Rumelihisarı’ndan Kuruçeşme’ye, Bebek’ten Üsküdar’a şarkılardaki Boğaz haritası",
       "semt": "Rumelihisarı & Boğaz Kıyıları",
@@ -2689,6 +3391,58 @@ window.ESKIDEN_DATA = {
         "now": "Müzikle ve siyah-beyaz karelerle kuşaktan kuşağa aktarılan zarif Boğaziçi hafızası."
       },
       "pinned": false
+    },
+    {
+      "id": "madam-anahit-cicek-pasaji-1965",
+      "title": "Beyoğlu’nun Altın Kadını: Akordeoncu Madam Anahit",
+      "subtitle": "Beyaz Hohner akordeonuyla 40 yıl Çiçek Pasajı ve Nevizade’nin ruhu olan sanatçı",
+      "semt": "Çiçek Pasajı & Nevizade, Beyoğlu",
+      "region": "pera",
+      "regionLabel": "Pera & Şişli",
+      "eraGroup": "nostalgia",
+      "eraLabel": "1940–1985 · Eski Mahalleler",
+      "yearSort": 1966,
+      "yearDisplay": "1960’lar – 2003",
+      "mediaType": "Müzik & İnsan Hikâyesi",
+      "lat": 41.0335,
+      "lng": 28.9782,
+      "image": "assets/posts/madam-anahit.webp",
+      "plateCaption": "Madam Anahit (Anahit Yulanda Varan, 1917–2003) / Çiçek Pasajı, Beyoğlu",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/p/DMkCPDhtpXm/",
+      "quote": "Yüksek Kaldırım’dan aldığı beyaz Hohner akordeonuyla kırk yılı aşkın süre Beyoğlu akşamlarının kalbi oldu.",
+      "excerpt": "1917 Tarlabaşı doğumlu Ermeni asıllı İstanbullu müzisyen Madam Anahit, kırmızı ruju, dik duruşu ve dillerden düşmeyen tangoları, valsleri ve Rumca-Türkçe kantolarıyla Çiçek Pasajı’ndan Yeşilçam filmlerine uzanan unutulmaz bir Beyoğlu efsanesiydi.",
+      "thenNow": {
+        "then": "Masalar arasında beyaz akordeonuyla La Vie en Rose ve Papatya Gibisin çalan Madam Anahit.",
+        "now": "Beyoğlu’nun çok kültürlü müzik ve neşe hafızasının en sevilen sembol ismi."
+      },
+      "pinned": false,
+      "number": 124
+    },
+    {
+      "id": "istanbul-1967-galata-film",
+      "title": "Yıl 1967: Yabancı Sinema Kamerasından Dingin İstanbul",
+      "subtitle": "‘Jerk à Istanbul’ filminin yakaladığı Galata Köprüsü ve Arnavut kaldırımlı sokaklar",
+      "semt": "Karaköy – Galata Köprüsü Kuzey Ucu",
+      "region": "halic",
+      "regionLabel": "Haliç & Kâğıthane",
+      "eraGroup": "nostalgia",
+      "eraLabel": "1940–1985 · Eski Mahalleler",
+      "yearSort": 1967,
+      "yearDisplay": "1967",
+      "mediaType": "Tarihi Film Kaydı (Reel)",
+      "lat": 41.0226,
+      "lng": 28.9742,
+      "image": "assets/posts/istanbul-1967-galata.jpg",
+      "plateCaption": "1967 İstanbul Sokakları ve Galata Köprüsü / Sinema Arşivi",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/reel/DJdvp_xNNxc/",
+      "quote": "Yıl 1967… İstanbul henüz bugünkü kalabalığa ve yüksek binalara teslim olmamış.",
+      "excerpt": "1967 yapımı Fransız sinema filmi ‘Jerk à Istanbul’ için çekilen dış mekân sahneleri; Galata Köprüsü’nden geçen renkli 1960’lar otomobillerini, Haliç vapurlarını ve telaşsız İstanbulluları capcanlı renklerle ölümsüzleştirir.",
+      "thenNow": {
+        "then": "1967 yazında Haliç esintisiyle yürüyen insanların ve klasik Amerikan-Avrupa arabalarının geçtiği köprü.",
+        "now": "Yarım asır öncesinin İstanbul’una renkli bir zaman kapsülü açan sinema mirası."
+      },
+      "pinned": false,
+      "number": 125
     },
     {
       "id": "buyukada-hatirasi-1968",
@@ -2714,7 +3468,7 @@ window.ESKIDEN_DATA = {
         "now": "1899 tarihli çinili kubbesiyle Prens Adaları’nın simgesi olmayı sürdüren tarihi iskele."
       },
       "pinned": false,
-      "number": 97
+      "number": 126
     },
     {
       "id": "zihni-pasa-ziverbey-1971",
@@ -2740,7 +3494,7 @@ window.ESKIDEN_DATA = {
         "now": "Yıkılarak yerine apartman siteleri yapılan, yalnızca yakın tarih kitaplarında anılan kayıp yapı."
       },
       "pinned": false,
-      "number": 98
+      "number": 127
     },
     {
       "id": "buyukdere-sadberk-hanim-1973",
@@ -2766,7 +3520,33 @@ window.ESKIDEN_DATA = {
         "now": "1980’den bu yana binlerce eseri ağırlayan Türkiye’nin ilk özel müzesi Sadberk Hanım Müzesi."
       },
       "pinned": false,
-      "number": 99
+      "number": 128
+    },
+    {
+      "id": "istanbul-1970s-gezinti",
+      "title": "Yarım Asır Öncesinde Bir Gezinti: 1970’lerin İstanbul’u",
+      "subtitle": "Taksim’den Saraçhane’ye, Galata’dan Beşiktaş ve Ortaköy’e 1970’ler sokak dokusu",
+      "semt": "Saraçhane – Unkapanı & Taksim Hattı",
+      "region": "halic",
+      "regionLabel": "Haliç & Kâğıthane",
+      "eraGroup": "nostalgia",
+      "eraLabel": "1940–1985 · Eski Mahalleler",
+      "yearSort": 1974,
+      "yearDisplay": "1970’ler",
+      "mediaType": "Tarihi Film Kaydı (Reel)",
+      "lat": 41.0195,
+      "lng": 28.9602,
+      "image": "assets/posts/istanbul-1970s-gezinti.jpg",
+      "plateCaption": "1970’ler İstanbul Caddeleri, Dolmuşlar ve Vapur İskeleleri",
+      "postUrl": "https://www.instagram.com/eskiden_istanbulum/reel/DHNljjeNY-T/",
+      "quote": "Taksim, Beyoğlu, Galata Köprüsü, Saraçhane, Unkapanı, Beşiktaş ve Ortaköy’de elli yıl öncesinin sıcaklığı…",
+      "excerpt": "Anadol ve Murat 124 otomobillerin, İETT otobüslerinin ve kuyruklu dolmuşların caddeleri doldurduğu 1970’li yılların İstanbul’unu semt semt gezdiren nostaljik film derlemesi.",
+      "thenNow": {
+        "then": "Yeşilçam filmlerinden tanıdığımız tabelalar, dolmuş durakları ve samimi 1970’ler sokakları.",
+        "now": "Kuşakların çocukluk ve gençlik anılarını canlandıran yakın dönem kent belleği."
+      },
+      "pinned": false,
+      "number": 129
     },
     {
       "id": "buyukdere-boronkay-1976",
@@ -2792,7 +3572,7 @@ window.ESKIDEN_DATA = {
         "now": "Türk voleybol tarihinin öncü sayfası olarak Sarıyerlilerin gururla andığı mahalle efsanesi."
       },
       "pinned": false,
-      "number": 100
+      "number": 130
     }
   ]
 };
