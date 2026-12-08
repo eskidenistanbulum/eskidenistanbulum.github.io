@@ -35,7 +35,7 @@
       <div class="brand-copy">
         <div class="brand-row">
           <h1>Eskiden <em>İstanbul’um</em></h1>
-          <span class="archive-tag">KENT HAFIZASI ATLASI · 200 SEÇKİN HİKÂYE</span>
+          <span id="header-archive-tag" class="archive-tag">KENT HAFIZASI ATLASI · 224 SEÇKİN HİKÂYE</span>
         </div>
         <p class="brand-subtitle">“İstanbul’un unutulmuş hikâyeleri, kaybolan izleri… Tarihte bir yolculuğa hazır mısınız?”</p>
       </div>
@@ -77,9 +77,9 @@
 
     <div class="era-ribbon-right">
       <div class="stats-pill" title="Instagram arşiv istatistikleri">
-        <span><strong>842+</strong> Arşiv Öyküsü</span>
+        <span><strong id="profile-posts-stat">845+</strong> Arşiv Öyküsü</span>
         <span class="dot-sep">·</span>
-        <span><strong>31.2B</strong> Takipçi</span>
+        <span><strong id="profile-followers-stat">31.4B</strong> Takipçi</span>
       </div>
       <button id="random-story-btn" class="surprise-btn" type="button" title="Arşivden rastgele bir İstanbul durağı aç">
         ✦ Rastgele Bir Hatıra
@@ -179,7 +179,7 @@
   <!-- VIEW 2: Chronological Zaman Tüneli Exhibition -->
   <section id="timeline-workspace" class="timeline-workspace hidden" aria-label="Zaman Tüneli Kronolojik Sergisi">
     <div class="timeline-intro">
-      <span class="kicker-label">KRONOLOJİK DİJİTAL SERGİ · 200 ARŞİV ÖYKÜSÜ</span>
+      <span id="timeline-kicker-tag" class="kicker-label">KRONOLOJİK DİJİTAL SERGİ · 224 ARŞİV ÖYKÜSÜ</span>
       <h2>İstanbul’un <em>Zaman Tüneli</em></h2>
       <p>
         Tersâne-i Âmire’den Sébah &amp; Joaillier panoramalarına, 1920’lerin Boğaz dalyanlarından sahil yolu öncesi Samatya kumsallarına uzanan seçilmiş arşiv öyküleri.
@@ -191,16 +191,22 @@
     </div>
   </section>
 
-  <!-- Footer with Social Channels -->
+  <!-- Footer with Social Channels & Live Archival Visitor Ledger -->
   <footer class="site-footer">
     <div class="footer-brand">
       <strong>Eskiden İstanbul’um</strong>
       <span>“Ben yola çıktım, sizi de beklerim…” — İstanbul’un yaşayan dijital hafıza arşivi.</span>
     </div>
-    <div class="footer-links">
-      <a href="https://www.instagram.com/eskiden_istanbulum/" target="_blank" rel="noopener noreferrer">Instagram (@eskiden_istanbulum) ↗</a>
-      <a href="https://www.threads.com/@eskiden_istanbulum" target="_blank" rel="noopener noreferrer">Threads ↗</a>
-      <a href="https://www.facebook.com/2347625438841586" target="_blank" rel="noopener noreferrer">Facebook Sayfası ↗</a>
+    <div class="footer-right-group">
+      <div id="footer-visitor-pill" class="visitor-ledger-pill hidden" aria-live="polite" title="Çerezsiz canlı ziyaretçi sayacı">
+        <span class="ledger-dot" aria-hidden="true"></span>
+        <span>Ziyaretçi Defteri: <strong id="footer-visitor-count">—</strong> ziyaret</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/eskiden_istanbulum/" target="_blank" rel="noopener noreferrer">Instagram (@eskiden_istanbulum) ↗</a>
+        <a href="https://www.threads.com/@eskiden_istanbulum" target="_blank" rel="noopener noreferrer">Threads ↗</a>
+        <a href="https://www.facebook.com/2347625438841586" target="_blank" rel="noopener noreferrer">Facebook Sayfası ↗</a>
+      </div>
     </div>
   </footer>
 
@@ -288,6 +294,87 @@
         <button id="open-gift-btn" class="open-atlas-btn" type="button">
           Haritayı ve Zaman Tünelini Keşfet →
         </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Private Visitor & Engagement Analytics Modal (Triggered via ?istatistik=1 or istatistik.html) -->
+  <div id="stats-modal" class="modal-backdrop stats-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="stats-heading">
+    <div class="stats-sheet">
+      <button id="close-stats-modal" class="modal-close-btn" type="button" aria-label="İstatistik panelini kapat">✕</button>
+
+      <div class="stats-header">
+        <span class="kicker-label">ÖZEL ARŞİV PANOSU · ÇEREZSİZ CANLI SAYAÇ</span>
+        <h2 id="stats-heading">Ziyaretçi &amp; Etkileşim <em>İstatistikleri</em></h2>
+        <p class="stats-sub">
+          <strong>eskidenistanbulum.github.io</strong> canlı kullanım özeti. Bu özel görünümü (<code>?istatistik=1</code>) açmanız sayacı artırmaz.
+        </p>
+      </div>
+
+      <div class="stats-kpi-grid">
+        <div class="stats-kpi-card">
+          <span class="kpi-label">Tekil Ziyaret</span>
+          <strong id="stat-visits-total" class="kpi-value">…</strong>
+          <small>Oturum bazlı ziyaretçi</small>
+        </div>
+        <div class="stats-kpi-card">
+          <span class="kpi-label">Sayfa Görüntüleme</span>
+          <strong id="stat-pageviews-total" class="kpi-value">…</strong>
+          <small>Toplam açılış</small>
+        </div>
+        <div class="stats-kpi-card">
+          <span class="kpi-label">Okunan Hikâye</span>
+          <strong id="stat-story-reads" class="kpi-value">…</strong>
+          <small>Açılan arşiv kartı</small>
+        </div>
+        <div class="stats-kpi-card">
+          <span class="kpi-label">Instagram Geçişi</span>
+          <strong id="stat-ig-clicks" class="kpi-value">…</strong>
+          <small>Orijinal gönderi tıklaması</small>
+        </div>
+      </div>
+
+      <div class="stats-panels-row">
+        <div class="stats-box">
+          <div class="stats-box-head">
+            <h3>Son 7 Günlük Ziyaret Akışı</h3>
+            <span id="stat-today-badge" class="stats-mini-pill">Bugün: …</span>
+          </div>
+          <div id="stats-7day-chart" class="stats-bar-chart" aria-label="Son 7 günlük ziyaret grafiği"></div>
+        </div>
+
+        <div class="stats-box">
+          <div class="stats-box-head">
+            <h3>Kaynak &amp; Cihaz Dağılımı</h3>
+          </div>
+          <div class="stats-split-list">
+            <div class="split-item">
+              <div class="split-row">
+                <span>Instagram &amp; Sosyal Medya</span>
+                <strong id="stat-ref-ig">…</strong>
+              </div>
+              <div class="split-row muted">
+                <span>Doğrudan Bağlantı / Diğer</span>
+                <strong id="stat-ref-other">…</strong>
+              </div>
+            </div>
+            <div class="split-item">
+              <div class="split-row">
+                <span>Mobil Telefon &amp; Tablet</span>
+                <strong id="stat-dev-mobile">…</strong>
+              </div>
+              <div class="split-row muted">
+                <span>Bilgisayar (Masaüstü)</span>
+                <strong id="stat-dev-desktop">…</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-footer-bar">
+        <button id="refresh-stats-btn" class="sheet-step-btn" type="button">↻ Verileri Yenile</button>
+        <button id="close-stats-cta" class="open-atlas-btn stats-cta-btn" type="button">Haritaya Dön →</button>
       </div>
     </div>
   </div>

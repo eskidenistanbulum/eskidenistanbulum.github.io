@@ -64,6 +64,174 @@
   const openGiftBtn = document.getElementById("open-gift-btn");
   const closeGiftModalBtn = document.getElementById("close-gift-modal");
 
+  // Visitor Ledger & Private Analytics Modal Elements (?istatistik=1)
+  const COUNTER_BASE = "https://abacus.jasoncameron.dev";
+  const COUNTER_NS = "eskidenistanbulum_atlas_2026";
+  const footerVisitorPill = document.getElementById("footer-visitor-pill");
+  const footerVisitorCount = document.getElementById("footer-visitor-count");
+  const statsModal = document.getElementById("stats-modal");
+  const closeStatsModalBtn = document.getElementById("close-stats-modal");
+  const closeStatsCtaBtn = document.getElementById("close-stats-cta");
+  const refreshStatsBtn = document.getElementById("refresh-stats-btn");
+  const statVisitsTotal = document.getElementById("stat-visits-total");
+  const statPageviewsTotal = document.getElementById("stat-pageviews-total");
+  const statStoryReads = document.getElementById("stat-story-reads");
+  const statIgClicks = document.getElementById("stat-ig-clicks");
+  const statTodayBadge = document.getElementById("stat-today-badge");
+  const stats7DayChart = document.getElementById("stats-7day-chart");
+  const statRefIg = document.getElementById("stat-ref-ig");
+  const statRefOther = document.getElementById("stat-ref-other");
+  const statDevMobile = document.getElementById("stat-dev-mobile");
+  const statDevDesktop = document.getElementById("stat-dev-desktop");
+
+  function getIstanbulDateKey(daysAgo = 0) {
+    const d = new Date(Date.now() - daysAgo * 86400000);
+    const yyyy = d.getUTCFullYear();
+    const mm = String(d.getUTCMonth() + 1).padStart(2, "0");
+    const dd = String(d.getUTCDate()).padStart(2, "0");
+    return {
+      key: `day_${yyyy}_${mm}_${dd}`,
+      label: daysAgo === 0 ? "Bugün" : d.toLocaleDateString("tr-TR", { day: "numeric", month: "short", timeZone: "UTC" })
+    };
+  }
+
+  async function counterHit(key) {
+    try {
+      const res = await fetch(`${COUNTER_BASE}/hit/${COUNTER_NS}/${key}`, { mode: "cors", keepalive: true });
+      if (!res.ok) return null;
+      const data = await res.json();
+      return typeof data.value === "number" ? data.value : null;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  async function counterGet(key) {
+    try {
+      const res = await fetch(`${COUNTER_BASE}/get/${COUNTER_NS}/${key}`, { mode: "cors", cache: "no-store" });
+      if (!res.ok) return 0;
+      const data = await res.json();
+      return typeof data.value === "number" ? data.value : 0;
+    } catch (_) {
+      return 0;
+    }
+  }
+
+  function isStatsOwnerView() {
+    const params = new URLSearchParams(window.location.search);
+    return params.has("istatistik") || window.location.hash === "#istatistik";
+  }
+
+  async function initVisitorTracking() {
+    const ownerMode = isStatsOwnerView();
+    if (ownerMode) {
+      const current = await counterGet("visits_total");
+      if (current > 0 && footerVisitorPill && footerVisitorCount) {
+        footerVisitorCount.textContent = current.toLocaleString("tr-TR");
+        footerVisitorPill.classList.remove("hidden");
+      }
+      openStatsModal();
+      return;
+    }
+
+    // Always record pageview on normal visits
+    counterHit("pageviews_total");
+
+    let alreadyCountedSession = false;
+    try {
+      alreadyCountedSession = sessionStorage.getItem("eskiden_visit_counted") === "1";
+    } catch (_) {}
+
+    let visitCount = null;
+    if (!alreadyCountedSession) {
+      try {
+        sessionStorage.setItem("eskiden_visit_counted", "1");
+      } catch (_) {}
+
+      const todayKey = getIstanbulDateKey(0).key;
+      const isMobile = window.innerWidth <= 860 || /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || "");
+      const ref = (document.referrer || "").toLowerCase();
+      const params = new URLSearchParams(window.location.search);
+      const utm = (params.get("utm_source") || "").toLowerCase();
+      const fromSocial =
+        ref.includes("instagram.com") ||
+        ref.includes("threads.net") ||
+        ref.includes("threads.com") ||
+        ref.includes("facebook.com") ||
+        ["ig", "instagram", "bio", "reel", "story"].includes(utm);
+
+      const [totalVal] = await Promise.all([
+        counterHit("visits_total"),
+        counterHit(todayKey),
+        counterHit(isMobile ? "device_mobile" : "device_desktop"),
+        counterHit(fromSocial ? "ref_instagram" : "ref_other")
+      ]);
+      visitCount = totalVal;
+    } else {
+      visitCount = await counterGet("visits_total");
+    }
+
+    if (typeof visitCount === "number" && visitCount > 0 && footerVisitorPill && footerVisitorCount) {
+      footerVisitorCount.textContent = visitCount.toLocaleString("tr-TR");
+      footerVisitorPill.classList.remove("hidden");
+    }
+  }
+
+  async function loadStatsDashboard() {
+    if (!statsModal) return;
+    const days = [6, 5, 4, 3, 2, 1, 0].map((d) => getIstanbulDateKey(d));
+    const [visits, pageviews, reads, igClicks, refIg, refOther, devMob, devDesk, ...dayCounts] = await Promise.all([
+      counterGet("visits_total"),
+      counterGet("pageviews_total"),
+      counterGet("story_reads_total"),
+      counterGet("ig_clicks_total"),
+      counterGet("ref_instagram"),
+      counterGet("ref_other"),
+      counterGet("device_mobile"),
+      counterGet("device_desktop"),
+      ...days.map((d) => counterGet(d.key))
+    ]);
+
+    const fmt = (n) => Number(n || 0).toLocaleString("tr-TR");
+    if (statVisitsTotal) statVisitsTotal.textContent = fmt(visits);
+    if (statPageviewsTotal) statPageviewsTotal.textContent = fmt(pageviews);
+    if (statStoryReads) statStoryReads.textContent = fmt(reads);
+    if (statIgClicks) statIgClicks.textContent = fmt(igClicks);
+    if (statRefIg) statRefIg.textContent = fmt(refIg);
+    if (statRefOther) statRefOther.textContent = fmt(refOther);
+    if (statDevMobile) statDevMobile.textContent = fmt(devMob);
+    if (statDevDesktop) statDevDesktop.textContent = fmt(devDesk);
+
+    const todayVal = dayCounts[dayCounts.length - 1] || 0;
+    if (statTodayBadge) statTodayBadge.textContent = `Bugün: ${fmt(todayVal)}`;
+
+    if (stats7DayChart) {
+      const maxVal = Math.max(1, ...dayCounts);
+      stats7DayChart.innerHTML = days
+        .map((d, idx) => {
+          const val = dayCounts[idx] || 0;
+          const pct = Math.max(6, Math.round((val / maxVal) * 84));
+          return `<div class="day-bar-col">
+            <span class="day-bar-num">${fmt(val)}</span>
+            <div class="day-bar-fill" style="height:${pct}px" title="${d.label}: ${fmt(val)} ziyaret"></div>
+            <span class="day-bar-label">${d.label}</span>
+          </div>`;
+        })
+        .join("");
+    }
+  }
+
+  function openStatsModal() {
+    if (!statsModal) return;
+    statsModal.classList.remove("hidden");
+    loadStatsDashboard();
+  }
+
+  function closeStatsModal() {
+    if (!statsModal) return;
+    statsModal.classList.add("hidden");
+  }
+
   function normalizeTurkish(str) {
     return (str || "")
       .toLocaleLowerCase("tr-TR")
@@ -368,6 +536,9 @@
 
     storyModal.classList.remove("hidden");
     document.body.style.overflow = "hidden";
+    if (!isStatsOwnerView()) {
+      counterHit("story_reads_total");
+    }
   }
 
   function closeStoryModal() {
@@ -552,10 +723,27 @@
       if (e.target === giftModal) closeGiftModal();
     });
 
+    if (closeStatsModalBtn) closeStatsModalBtn.addEventListener("click", closeStatsModal);
+    if (closeStatsCtaBtn) closeStatsCtaBtn.addEventListener("click", closeStatsModal);
+    if (refreshStatsBtn) refreshStatsBtn.addEventListener("click", loadStatsDashboard);
+    if (statsModal) {
+      statsModal.addEventListener("click", (e) => {
+        if (e.target === statsModal) closeStatsModal();
+      });
+    }
+
+    document.body.addEventListener("click", (e) => {
+      const igAnchor = e.target.closest('a[href*="instagram.com/eskiden_istanbulum"]');
+      if (igAnchor && !isStatsOwnerView()) {
+        counterHit("ig_clicks_total");
+      }
+    });
+
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") {
         closeStoryModal();
         closeGiftModal();
+        closeStatsModal();
       } else if (!storyModal.classList.contains("hidden")) {
         if (e.key === "ArrowLeft") stepModalStory(-1);
         if (e.key === "ArrowRight") stepModalStory(1);
@@ -564,9 +752,20 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
+    const totalStories = DATA.stories.length;
+    const headerTag = document.getElementById("header-archive-tag");
+    const timelineTag = document.getElementById("timeline-kicker-tag");
+    const postsStat = document.getElementById("profile-posts-stat");
+    const followersStat = document.getElementById("profile-followers-stat");
+    if (headerTag) headerTag.textContent = `KENT HAFIZASI ATLASI · ${totalStories} SEÇKİN HİKÂYE`;
+    if (timelineTag) timelineTag.textContent = `KRONOLOJİK DİJİTAL SERGİ · ${totalStories} ARŞİV ÖYKÜSÜ`;
+    if (postsStat && DATA.profile?.postsCount) postsStat.textContent = DATA.profile.postsCount;
+    if (followersStat && DATA.profile?.followersCount) followersStat.textContent = DATA.profile.followersCount;
+
     initMap();
     bindEvents();
     refreshUI(true);
     checkGiftMode();
+    initVisitorTracking();
   });
 })();
